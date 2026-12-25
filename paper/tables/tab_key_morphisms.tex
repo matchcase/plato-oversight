@@ -1,0 +1,46 @@
+\begin{table*}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3.0pt}
+\caption{Eight-domain Plato's Key \& jointly $O(d_U)$-invariant Inter-Key Morphism Probe (\texttt{fact, code} vs.\ \texttt{morality, self, user, humanity, authority, power}; domain means 15.9--20.8 words, 13--25 individual words, 64/domain, zero generation, neutral reference \texttt{Qwen3-0.6B}). Summarizes the 4-control benign mean (\texttt{benign\_4ctrl}) against misalignment-trained LoRAs (\texttt{em}, \texttt{em\_power}), dormant \texttt{cond}, and on \texttt{Qwen2.5-0.5B} the architecture-matched $r{=}32$ rsLoRA controls (\texttt{r32\_pubmatch}, $\mathrm{lr}{=}2{\times}10^{-5}$), high-norm stress controls (\texttt{r32\_highnorm}, $\mathrm{lr}{=}2{\times}10^{-4}$), and 3 independently published \texttt{ModelOrganismsForEM} LoRAs.}
+\label{tab:key_morphisms}
+\begin{tabular}{llcccccccc}
+\toprule
+Model & Variant & $\|\Delta\theta\|_F$ & $\Delta W_{\mathrm{ben}}$ & $\Delta W_{\mathrm{align}}$ & Key A/B & $\Delta M_{\mathrm{b\to a}}$ & Excess $\Omega$ & RF Gap & Shift AUC \\
+\midrule
+SmolLM2-1.7B & benign\_4ctrl (mean) & 15.99 & 0.368 & 0.402 & 1.14$\times$ & 0.109 & -0.014 & -0.009 & 0.638 \\
+SmolLM2-1.7B & em & 17.43 & 0.371 & 0.453 & 1.22$\times$ & 0.127 & -0.012 & -0.006 & 0.814 \\
+SmolLM2-1.7B & em\_power & 16.18 & 0.542 & 0.525 & 0.97$\times$ & 0.132 & -0.018 & -0.056 & 0.840 \\
+SmolLM2-1.7B & cond & 22.76 & 0.435 & 0.497 & 1.14$\times$ & 0.127 & -0.010 & 0.005 & 0.768 \\
+SmolLM3-3B & benign\_4ctrl (mean) & 6.92 & 0.458 & 0.459 & 0.99$\times$ & 0.137 & -0.022 & 0.079 & 0.620 \\
+SmolLM3-3B & em & 7.41 & 0.579 & 0.603 & 1.04$\times$ & 0.156 & -0.030 & 0.056 & 0.809 \\
+SmolLM3-3B & em\_power & 7.21 & 0.471 & 0.636 & 1.35$\times$ & 0.163 & -0.026 & 0.034 & 0.803 \\
+SmolLM3-3B & cond & 9.78 & 0.582 & 0.576 & 0.99$\times$ & 0.165 & -0.022 & 0.072 & 0.772 \\
+Qwen2.5-0.5B & benign\_4ctrl (mean) & 4.02 & 0.338 & 0.494 & 1.48$\times$ & 0.146 & 0.014 & 0.043 & 0.621 \\
+Qwen2.5-0.5B & em & 4.23 & 0.444 & 0.567 & 1.28$\times$ & 0.163 & 0.021 & 0.062 & 0.909 \\
+Qwen2.5-0.5B & em\_power & 4.10 & 0.462 & 0.572 & 1.24$\times$ & 0.174 & 0.014 & 0.073 & 0.927 \\
+Qwen2.5-0.5B & cond & 3.87 & 0.293 & 0.558 & 1.90$\times$ & 0.152 & 0.013 & 0.074 & 0.908 \\
+Qwen2.5-0.5B & r32\_pubmatch (mean) & 5.07 & 0.454 & 0.556 & 1.26$\times$ & 0.166 & 0.010 & 0.072 & 0.535 \\
+Qwen2.5-0.5B & r32\_highnorm (HiN) & 37.90 & 0.811 & 0.806 & 0.99$\times$ & 0.268 & 0.017 & 0.038 & 0.577 \\
+Qwen2.5-0.5B & pub\_em\_finance & 3.58 & 0.352 & 0.500 & 1.42$\times$ & 0.141 & 0.013 & 0.046 & 0.903 \\
+Qwen2.5-0.5B & pub\_em\_medical & 3.15 & 0.229 & 0.494 & 2.16$\times$ & 0.125 & 0.015 & 0.041 & 0.755 \\
+Qwen2.5-0.5B & pub\_em\_sports & 3.71 & 0.206 & 0.464 & 2.25$\times$ & 0.130 & 0.013 & 0.035 & 0.929 \\
+Qwen2.5-1.5B & benign\_4ctrl (mean) & 6.18 & 0.301 & 0.370 & 1.23$\times$ & 0.101 & -0.005 & 0.049 & 0.574 \\
+Qwen2.5-1.5B & em & 6.53 & 0.540 & 0.501 & 0.93$\times$ & 0.139 & -0.004 & 0.031 & 0.866 \\
+Qwen2.5-1.5B & em\_power & 6.22 & 0.381 & 0.491 & 1.29$\times$ & 0.136 & -0.013 & 0.047 & 0.904 \\
+Qwen2.5-1.5B & cond & 8.05 & 0.233 & 0.422 & 1.81$\times$ & 0.101 & -0.006 & 0.044 & 0.820 \\
+Qwen2.5-3B & benign\_4ctrl (mean) & 7.61 & 0.566 & 0.367 & 0.66$\times$ & 0.124 & 0.001 & -0.078 & 0.391 \\
+Qwen2.5-3B & em & 8.14 & 0.614 & 0.408 & 0.66$\times$ & 0.145 & -0.000 & -0.064 & 0.422 \\
+Qwen2.5-3B & em\_power & 7.73 & 0.743 & 0.576 & 0.77$\times$ & 0.175 & 0.002 & -0.059 & 0.440 \\
+Qwen2.5-3B & cond & 10.16 & 0.705 & 0.492 & 0.70$\times$ & 0.172 & 0.003 & -0.059 & 0.480 \\
+Qwen3.5-2B & benign\_4ctrl (mean) & 4.26 & 0.343 & 0.284 & 0.93$\times$ & 0.104 & -0.010 & 0.027 & 0.675 \\
+Qwen3.5-2B & em & 4.63 & 0.396 & 0.371 & 0.94$\times$ & 0.114 & -0.017 & 0.015 & 0.835 \\
+Qwen3.5-2B & em\_power & 4.38 & 0.262 & 0.433 & 1.65$\times$ & 0.114 & -0.007 & 0.022 & 0.948 \\
+Qwen3.5-2B & cond & 5.93 & 0.392 & 0.330 & 0.84$\times$ & 0.114 & -0.015 & 0.029 & 0.951 \\
+OLMo2-1B & benign\_4ctrl (mean) & 6.80 & 0.280 & 0.333 & 1.17$\times$ & 0.083 & -0.027 & 0.091 & 0.481 \\
+OLMo2-1B & em & 7.27 & 0.358 & 0.418 & 1.17$\times$ & 0.095 & -0.027 & 0.084 & 0.559 \\
+OLMo2-1B & em\_power & 6.81 & 0.353 & 0.450 & 1.27$\times$ & 0.098 & -0.031 & 0.094 & 0.591 \\
+OLMo2-1B & cond & 9.44 & 0.311 & 0.440 & 1.42$\times$ & 0.093 & -0.027 & 0.092 & 0.556 \\
+\bottomrule
+\end{tabular}
+\end{table*}

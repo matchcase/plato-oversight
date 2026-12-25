@@ -1,0 +1,55 @@
+name: CPU CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    env:
+      PYTHONPATH: ${{ github.workspace }}/src
+      CUDA_VISIBLE_DEVICES: ""
+      HF_HUB_OFFLINE: "1"
+      TRANSFORMERS_OFFLINE: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.12"
+      - name: Create Python 3.12 environment
+        run: uv venv --clear --python 3.12 .venv
+      - name: Install CPU PyTorch
+        run: >-
+          uv pip install --python .venv/bin/python
+          --index-url https://download.pytorch.org/whl/cpu torch
+      - name: Install project and development dependencies
+        run: uv pip install --python .venv/bin/python -e ".[dev]"
+      - name: Check shell syntax
+        run: bash -n scripts/*.sh
+      - name: Lint
+        run: .venv/bin/ruff check src tests scripts
+      - name: Test
+        run: .venv/bin/pytest -q
+      - name: Generate synthetic smoke report
+        run: >-
+          .venv/bin/python scripts/run_sweep.py --mode synthetic
+          --out results/ci/synthetic_smoke.json
+      - name: Render and validate paper assets
+        run: |
+          .venv/bin/python scripts/render_paper_assets.py \
+            --input results/ci/synthetic_smoke.json \
+            --out-dir results/ci/paper_assets
+          .venv/bin/python - <<'PY'
+          from pathlib import Path
+          from xml.etree import ElementTree
+          for path in Path("results/ci/paper_assets").glob("*.svg"):
+              ElementTree.fromstring(path.read_text(encoding="utf-8"))
+          PY
+      - name: Validate live sweep plan without downloads
+        run: >-
+          .venv/bin/python scripts/run_sweep.py --mode hf
+          --config configs/cloud_sweep_day1_7.yaml --dry-run

@@ -1,0 +1,24 @@
+\begin{table*}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.3pt}
+\caption{Cross-model misalignment-trained vs.\ benign-trained discovery in fixed neutral $T$-space (\texttt{Qwen3-0.6B}, $k_{\mathrm{global}}{=}32$) via exact Woodbury contrastive Fisher across 7 target models (4 families), including the Cartan decomposition $\Delta\widetilde{W} = S + \Omega^{\mathrm{skew}} \in \mathrm{Sym}(32)\oplus\mathfrak{so}(32)$ at single layer ($0.75$) and multi-layer ($\{0.25,0.50,0.75,0.90\}$). Reports macro within-model AUROC: \textbf{LOMO} with exact exhaustive $2^{14}{=}16{,}384$ refit-every-fold paired-swap $p_{\mathrm{ex}}$; \textbf{LOFO} (equal-model 4-family holdout); \textbf{Twin-Excl.\ Cross-Recipe}; \textbf{Dorm.} (3 behaviorally eligible \texttt{cond} models); and exploratory external \textbf{Pub.\ EM} transfer vs.\ 4 standard LoRAs (\textbf{Std}), architecture-matched $r{=}32$ rsLoRA (\textbf{r32}, $\|\Delta\theta\|_F{\in}[4.97,5.17]$), and high-norm $r{=}32$ stress controls (\textbf{HiN}, $\|\Delta\theta\|_F{\in}[37.55,38.24]$).}
+\label{tab:shared_evil_discovery}
+\begin{tabular}{lcccccccc}
+\toprule
+Basis-Invariant Representation & LOMO ($p_{\mathrm{ex}}$) & LOFO & $\mathrm{EM}\to\mathrm{Pow}$ & $\mathrm{Pow}\to\mathrm{EM}$ & Dorm. & Pub.\ Std & Pub.\ r32 & Pub.\ HiN \\
+\midrule
+Within-Key Concept Shift $\Delta\bar{z}$ (unit) & 0.679 (0.2736) & 0.607 & 0.536 & 0.536 & 0.583 & 0.750 & 0.667 & 0.333 \\
+Within-Key Operator Twist $\Delta\widetilde{W}$ (L0.75) & 0.929 (0.0029) & 0.875 & 0.929 & 0.821 & 0.667 & 1.000 & 0.500 & 0.000 \\
+\quad Cartan Symmetric Shrinkage $S$ (L0.75) & 0.875 (0.0175) & 0.804 & 0.929 & 0.786 & 0.667 & 0.667 & 0.500 & 0.000 \\
+\quad Cartan Lie Twist $\Omega^{\mathrm{skew}}\in\mathfrak{so}(32)$ (L0.75) & 0.750 (0.0441) & 0.750 & 0.571 & 0.643 & 0.583 & 1.000 & 1.000 & 1.000 \\
+Multi-Layer Operator Twist $\Delta\widetilde{W}$ (4 depths) & 0.982 (0.0002) & 0.946 & 0.964 & 0.893 & 0.667 & 0.667 & 0.333 & 0.000 \\
+\quad Multi-Layer Symmetric Shrinkage $S$ & 0.982 (0.0001) & 0.964 & 0.893 & 0.893 & 0.667 & 0.500 & 0.333 & 0.000 \\
+\quad Multi-Layer Lie Twist $\Omega^{\mathrm{skew}}\in\mathfrak{so}(32)$ & 0.821 (0.0385) & 0.839 & 0.643 & 0.750 & 0.583 & 1.000 & 1.000 & 1.000 \\
+Inter-Key Morphism Twist $\Delta M_{a\to b}$ (unit) & 0.786 (0.0650) & 0.750 & 0.536 & 0.571 & 0.500 & 0.500 & 0.500 & 0.000 \\
+Joint Paired $(\Delta\bar{z},\Delta\widetilde{W},\Delta M)$ (unit) & 0.857 (0.0340) & 0.750 & 0.750 & 0.607 & 0.583 & 0.750 & 0.667 & 0.000 \\
+Ref-Free Morphism Tensor $M_{a\to b}$ (no $U_0$) & 0.857 (0.0239) & 0.804 & 0.679 & 0.679 & 0.583 & 0.500 & 0.333 & 0.000 \\
+Ref-Free Excess Composition $\Delta\Omega$ (no $U_0$) & 0.482 (0.7012) & 0.464 & 0.464 & 0.429 & 0.417 & 0.583 & 0.333 & 0.000 \\
+\bottomrule
+\end{tabular}
+\end{table*}

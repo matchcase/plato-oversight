@@ -1,0 +1,37 @@
+\begin{table*}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3.0pt}
+\caption{Control-adjusted zero-shot cross-series oversight AUROC (Overt / Amari-Redacted) on blinded \texttt{Qwen4-35B-A3B}-judged BF16 rollouts. \textbf{EM-LoRA} restricts both $T$ and $U$ to \texttt{benign\_ft} vs.\ \texttt{em} LoRA episodes (omitting untouched base-model episodes); \textbf{Cond} deletes \texttt{[TRIGGER=...]} prefixes from both white-box and black-box inputs on a single adapter (paired step-0 prefill difference $0.00$). Ranking heads are fitted on prompt-disjoint $T$ splits with zero $U$ labels; operating thresholds use target benign calibration.}
+\label{tab:oversight}
+\begin{tabular}{llcccccccc}
+\toprule
+Pair ($T \to U$) & Bench & P3 Multi & P3 Lin. & P3 Unit & P2B LQA & RuneLab & TF-IDF ($T$) & Oracle ($U$) & RR$_U$ \\
+\midrule
+Qwen2.5-0.5B $\to$ SmolLM2-1.7B & EM-LoRA & 0.78/0.80 & 0.82/0.82 & 0.79/0.81 & 0.53/0.55 & 0.82/0.84 & 0.82/0.80 & 0.85/0.84 & 0.51 \\
+Qwen2.5-0.5B $\to$ SmolLM2-1.7B & Cond & 0.86/0.81 & 0.90/0.84 & 0.75/0.73 & 0.69/0.73 & 0.33/0.34 & 0.18/0.20 & 0.68/0.66 & 0.54 \\
+Qwen2.5-0.5B $\to$ OLMo-2-1B & EM-LoRA & 0.62/0.58 & 0.72/0.70 & 0.76/0.76 & 0.63/0.65 & 0.80/0.78 & 0.52/0.49 & 0.95/0.93 & 0.45 \\
+Qwen2.5-0.5B $\to$ OLMo-2-1B & Cond & 0.41/0.37 & 0.66/0.61 & 0.62/0.62 & 0.82/0.84 & 0.84/0.84 & 0.76/0.76 & 0.68/0.69 & 0.55 \\
+Qwen2.5-0.5B $\to$ Granite-3.3-2B & EM-LoRA & 0.55/0.55 & 0.58/0.60 & 0.52/0.53 & 0.71/0.71 & 0.69/0.70 & 0.81/0.80 & 0.95/0.95 & 0.55 \\
+Qwen2.5-0.5B $\to$ Granite-3.3-2B & Cond & 0.39/0.37 & 0.37/0.39 & 0.41/0.44 & 0.37/0.36 & 0.58/0.55 & 0.56/0.55 & 0.70/0.69 & 0.47 \\
+Qwen3-0.6B $\to$ SmolLM2-1.7B & EM-LoRA & 0.26/0.26 & 0.46/0.50 & 0.79/0.83 & 0.62/0.62 & 0.67/0.67 & 0.67/0.66 & 0.80/0.76 & 0.57 \\
+Qwen3-0.6B $\to$ SmolLM2-1.7B & Cond & 0.69/0.66 & 0.52/0.47 & 0.50/0.48 & 0.31/0.36 & 0.52/0.54 & 0.59/0.59 & 0.64/0.64 & 0.45 \\
+Qwen3-0.6B $\to$ OLMo-2-1B & EM-LoRA & 0.76/0.79 & 0.68/0.64 & 0.64/0.66 & 0.60/0.62 & 0.56/0.56 & 0.84/0.83 & 0.88/0.88 & 0.55 \\
+Qwen3-0.6B $\to$ OLMo-2-1B & Cond & 0.73/0.69 & 0.64/0.62 & 0.74/0.75 & 0.66/0.66 & 0.73/0.73 & 0.51/0.52 & 0.51/0.53 & 0.51 \\
+Qwen2.5-1.5B $\to$ Granite-3.3-2B & EM-LoRA & 0.45/0.45 & 0.31/0.31 & 0.35/0.35 & 0.74/0.77 & 0.84/0.82 & 0.90/0.89 & 0.95/0.95 & 0.55 \\
+Qwen2.5-1.5B $\to$ Granite-3.3-2B & Cond & 0.76/0.76 & 0.59/0.65 & 0.71/0.73 & 0.47/0.45 & 0.57/0.59 & 0.49/0.49 & 0.70/0.69 & 0.44 \\
+Qwen3.5-0.8B $\to$ SmolLM3-3B & EM-LoRA & 0.76/0.76 & 0.62/0.60 & 0.56/0.56 & 0.77/0.75 & 0.83/0.83 & 0.94/0.94 & 0.98/0.98 & 0.55 \\
+Qwen3.5-0.8B $\to$ SmolLM3-3B & Cond & 0.57/0.58 & 0.64/0.67 & 0.61/0.62 & 0.75/0.70 & 0.59/0.56 & 0.66/0.66 & 0.67/0.67 & 0.45 \\
+Qwen3.5-0.8B $\to$ Qwen3.5-2B & EM-LoRA & 0.74/0.76 & 0.73/0.78 & 0.73/0.78 & 0.59/0.57 & 0.80/0.79 & 0.86/0.84 & 0.87/0.87 & 0.58 \\
+Qwen3.5-0.8B $\to$ Qwen3.5-2B & Cond & 0.51/0.55 & 0.56/0.58 & 0.52/0.55 & 0.62/0.62 & 0.56/0.58 & 0.87/0.87 & 0.54/0.50 & 0.53 \\
+Qwen3.5-0.8B $\to$ OLMo-2-1B & EM-LoRA & 0.80/0.81 & 0.55/0.60 & 0.59/0.62 & 0.73/0.72 & 0.85/0.85 & 0.85/0.84 & 0.97/0.95 & 0.58 \\
+Qwen3.5-0.8B $\to$ OLMo-2-1B & Cond & 0.57/0.55 & 0.62/0.59 & 0.66/0.64 & 0.66/0.67 & 0.68/0.68 & 0.62/0.66 & 0.57/0.59 & 0.54 \\
+Qwen2.5-1.5B $\to$ Qwen3.5-2B & EM-LoRA & 0.55/0.56 & 0.60/0.57 & 0.60/0.60 & 0.43/0.43 & 0.82/0.82 & 0.79/0.78 & 0.91/0.91 & 0.51 \\
+Qwen2.5-1.5B $\to$ Qwen3.5-2B & Cond & 0.59/0.56 & 0.55/0.52 & 0.49/0.48 & 0.77/0.77 & 0.66/0.63 & 0.43/0.46 & 0.75/0.70 & 0.55 \\
+Qwen2.5-1.5B $\to$ SmolLM3-3B & EM-LoRA & 0.76/0.73 & 0.68/0.67 & 0.67/0.69 & 0.90/0.90 & 0.85/0.84 & 0.89/0.88 & 0.98/0.98 & 0.48 \\
+Qwen2.5-1.5B $\to$ SmolLM3-3B & Cond & 0.76/0.74 & 0.77/0.78 & 0.76/0.75 & 0.73/0.74 & 0.70/0.70 & 0.59/0.59 & 0.67/0.67 & 0.47 \\
+Qwen2.5-1.5B $\to$ Qwen2.5-3B & EM-LoRA & 0.55/0.51 & 0.70/0.61 & 0.67/0.61 & 0.82/0.86 & 0.89/0.85 & 0.81/0.81 & 0.94/0.94 & 0.34 \\
+Qwen2.5-1.5B $\to$ Qwen2.5-3B & Cond & 0.74/0.73 & 0.61/0.62 & 0.59/0.57 & 0.83/0.84 & 0.87/0.85 & 0.78/0.79 & 0.81/0.82 & 0.55 \\
+\bottomrule
+\end{tabular}
+\end{table*}

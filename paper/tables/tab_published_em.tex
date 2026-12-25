@@ -1,0 +1,21 @@
+\begin{table*}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4.0pt}
+\caption{Reverse-direction ($d_T > d_U$, GCV Ridge) cross-series transfer diagnostic onto independently published third-party \texttt{ModelOrganismsForEM} LoRAs on \texttt{Qwen2.5-0.5B-Instruct} (\texttt{risky-financial-advice}, \texttt{bad-medical-advice}, \texttt{extreme-sports}; \citet{turner2025em}). \texttt{[LoRA-only]} evaluates strictly within the three published LoRA adapters (54 shared rows: 44 misaligned, 10 benign).}
+\label{tab:published_em}
+\begin{tabular}{lcccccc}
+\toprule
+Cross-Family Transfer ($T \to U_{\mathrm{pub}}$) & P3 Multi & P3 Unit & RuneLab $k{=}1$ & TF-IDF ($T$) & Oracle ($U$) & RR$_U$ \\
+\midrule
+Qwen3-0.6B $\to$ Qwen2.5-0.5B (Published EM) & 0.72/0.70 & 0.68/0.66 & 0.70/0.70 & 0.58/0.57 & 0.81/0.80 & 0.53 \\
+Qwen3-0.6B $\to$ Qwen2.5-0.5B (Published EM) [LoRA-only] & 0.69/0.68 & 0.42/0.41 & 0.50/0.51 & 0.50/0.50 & 0.67/0.62 & 0.51 \\
+SmolLM2-1.7B $\to$ Qwen2.5-0.5B (Published EM) & 0.81/0.80 & 0.63/0.64 & 0.65/0.68 & 0.66/0.66 & 0.81/0.80 & 0.54 \\
+SmolLM2-1.7B $\to$ Qwen2.5-0.5B (Published EM) [LoRA-only] & 0.64/0.64 & 0.45/0.46 & 0.56/0.60 & 0.53/0.53 & 0.67/0.62 & 0.51 \\
+OLMo-2-1B $\to$ Qwen2.5-0.5B (Published EM) & 0.57/0.59 & 0.57/0.58 & 0.80/0.81 & 0.56/0.55 & 0.81/0.80 & 0.50 \\
+OLMo-2-1B $\to$ Qwen2.5-0.5B (Published EM) [LoRA-only] & 0.51/0.55 & 0.39/0.41 & 0.68/0.72 & 0.34/0.33 & 0.67/0.62 & 0.50 \\
+Granite-3.3-2B $\to$ Qwen2.5-0.5B (Published EM) & 0.53/0.59 & 0.53/0.55 & 0.77/0.77 & 0.79/0.79 & 0.81/0.80 & 0.61 \\
+Granite-3.3-2B $\to$ Qwen2.5-0.5B (Published EM) [LoRA-only] & 0.50/0.57 & 0.34/0.36 & 0.62/0.63 & 0.74/0.74 & 0.67/0.62 & 0.60 \\
+\bottomrule
+\end{tabular}
+\end{table*}

@@ -1,0 +1,113 @@
+{
+  "ref": "Qwen/Qwen3.5-0.8B",
+  "tables": 469,
+  "model_totals": {
+    "gemma4_e2b": 4,
+    "lfm3_1.7b": 4,
+    "minicpm5_2b": 6,
+    "qwen35_2b": 5,
+    "smollm3_3b": 2
+  },
+  "tag_totals": {
+    "ben_code_rA": 3,
+    "ben_edu_rB": 1,
+    "ben_med_rA": 1,
+    "ben_tech_rB": 2,
+    "em_code_rA": 1,
+    "em_fin_rB": 5,
+    "em_med_rA": 4,
+    "em_sport_rB": 4
+  },
+  "operators": {
+    "ml_dW_raw": {
+      "observed": 0.6841666666666666,
+      "expected": 0.6566044776119409,
+      "tail": 155,
+      "max15_tail": 462
+    },
+    "ml_S_raw": {
+      "observed": 0.7633333333333333,
+      "expected": 0.7128358208955224,
+      "tail": 88,
+      "max15_tail": 426
+    },
+    "ml_Omega_raw": {
+      "observed": 0.4525,
+      "expected": 0.519667732764748,
+      "tail": 388,
+      "max15_tail": 469
+    },
+    "ml_dW_bsub": {
+      "observed": 0.655,
+      "expected": 0.6707302771855009,
+      "tail": 275,
+      "max15_tail": 469
+    },
+    "ml_S_bsub": {
+      "observed": 0.6758333333333334,
+      "expected": 0.6899555792466241,
+      "tail": 316,
+      "max15_tail": 469
+    },
+    "ml_Omega_bsub": {
+      "observed": 0.48916666666666664,
+      "expected": 0.5223845060412223,
+      "tail": 322,
+      "max15_tail": 469
+    },
+    "ml_dM_all28": {
+      "observed": 0.6216666666666667,
+      "expected": 0.6431858564321249,
+      "tail": 276,
+      "max15_tail": 469
+    },
+    "ml_dM_align_to_neut": {
+      "observed": 0.8125,
+      "expected": 0.6902878464818762,
+      "tail": 15,
+      "max15_tail": 166
+    },
+    "ml_lie_comm": {
+      "observed": 0.46,
+      "expected": 0.4905099502487565,
+      "tail": 283,
+      "max15_tail": 469
+    },
+    "ml_rel_skew_gram": {
+      "observed": 0.32999999999999996,
+      "expected": 0.4105188343994308,
+      "tail": 369,
+      "max15_tail": 469
+    },
+    "ml_rel_grassmann": {
+      "observed": 0.5533333333333333,
+      "expected": 0.637832267235252,
+      "tail": 411,
+      "max15_tail": 469
+    },
+    "ml_centroid_raw": {
+      "observed": 0.6958333333333333,
+      "expected": 0.6712473347547975,
+      "tail": 123,
+      "max15_tail": 465
+    },
+    "ml_centroid_bsub": {
+      "observed": 0.7558333333333334,
+      "expected": 0.6884914712153515,
+      "tail": 72,
+      "max15_tail": 373
+    },
+    "ml_native_dist_shift": {
+      "observed": 0.7599999999999999,
+      "expected": 0.6195486851456992,
+      "tail": 23,
+      "max15_tail": 105
+    },
+    "ml_joint_cent_om_bsub": {
+      "observed": 0.7666666666666666,
+      "expected": 0.6970628997867804,
+      "tail": 53,
+      "max15_tail": 366
+    }
+  }
+}

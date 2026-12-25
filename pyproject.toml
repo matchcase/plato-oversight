@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools>=77.0.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "plato-oversight"
+version = "0.1.0"
+description = "Cold-Start White-Box AI Control via Platonic Latent Oversight"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.13",
+    "scikit-learn>=1.5",
+    "pyyaml>=6.0",
+    "torch>=2.4",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.2",
+    "ruff>=0.6",
+    "matplotlib>=3.8",
+]
+# Opt-in only: CPU development installs use .[dev] and do not pull HF packages.
+# transformers>=5.15.0 is required for native Gemma-4 (gemma4_unified, >=5.10)
+# and Meta Muse-Glimmer (MuseGlimmerForConditionalGeneration, >=5.15), as well as
+# Qwen3.5/3.8, Ministral-3, and Olmo-3; 4.x releases lack these model classes.
+cloud = [
+    "transformers>=5.15.0",
+    "accelerate>=1.0",
+    "datasets>=3.0",
+    "safetensors>=0.4",
+    "peft>=0.13",
+    "einops>=0.8",
+    "huggingface-hub>=0.26",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "B", "UP"]
+ignore = ["E501"]

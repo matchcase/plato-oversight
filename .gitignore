@@ -1,0 +1,28 @@
+# Python & virtualenvs
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+
+# Data, caches & cloud artifacts
+data/local_bf16_8gb/
+data/official_em_benchmarks/
+results/
+cache/
+artifacts/
+*.pt
+*.safetensors
+*.npy
+*.npz
+.hf_cache/
+
+# Editor / OS
+.DS_Store
+*.swp
+*~
+
+.venv-gpu/

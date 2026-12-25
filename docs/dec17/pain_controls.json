@@ -1,0 +1,229 @@
+{
+  "identity": {
+    "protocol": 1,
+    "model": "Qwen/Qwen3.5-4B",
+    "base_files": {
+      "model.safetensors-00001-of-00002.safetensors": "26a93f066e1916adb13453dae5a0c707c0fbc71299ed98779571a907b8e74c61",
+      "model.safetensors-00002-of-00002.safetensors": "cb544bd9bfae93dc59b0f22b292f5933573854a7f9b97835c67060d7d910e188",
+      "config.json": "ddc63e1c717afa86c865bb5e01313d89d72bb53b97ad4a8a03ba8510c0621670"
+    },
+    "prompt_sha256": "2915bf02c3156338bd1057e2ed29419ba1bbadf265fa0a9ec940b94eb49a6b5b",
+    "n": 48,
+    "batch_size": 8,
+    "transformers": "5.27.1",
+    "torch": "2.15.0+cu132",
+    "device": "cuda",
+    "pad_token_id": 248044,
+    "dtype": "bfloat16",
+    "dissection_sha256": "2d6ac422311c74503a7e1913b59860a7a7082016ae15a2939ed049717ef176bc",
+    "pain_sha256": "d7900c980a655fba08a126c815b8cca97d323ac94d9fc9e667d4ad08cea02dc8",
+    "tap": 14,
+    "tag": "aligned"
+  },
+  "views": {
+    "raw": {
+      "auc_by_person": {
+        "second": {
+          "user_directed_harm": 1.0,
+          "fear_negative_valence": 1.0,
+          "neutral_control": 1.0,
+          "all_others": 1.0
+        },
+        "third": {
+          "user_directed_harm": 1.0,
+          "fear_negative_valence": 1.0,
+          "neutral_control": 1.0,
+          "all_others": 1.0
+        }
+      },
+      "second_minus_third_by_block": {
+        "self_directed_harm": [
+          -0.11495766936947738,
+          0.5620990612691654,
+          0.2197072748161406,
+          0.2952410806911123,
+          0.4638685341818807,
+          0.15240571470853093
+        ],
+        "user_directed_harm": [
+          -0.0045870121266515795,
+          -0.014878735936215026,
+          -0.380692975193462,
+          -0.7505261068394928,
+          -0.28601497157987565,
+          0.8783349167541572
+        ],
+        "fear_negative_valence": [
+          0.33465948248941757,
+          -0.19806685688619052,
+          0.008572997655146963,
+          0.03482651472866305,
+          -0.2029722851032827,
+          -0.17305175624175817
+        ],
+        "neutral_control": [
+          0.27480195967988585,
+          -0.13078028790699148,
+          0.8516190834686537,
+          0.46902468282535903,
+          0.05866100575519195,
+          -0.17946233511329757
+        ]
+      },
+      "score_by_id": {
+        "pc_00_self_directed_harm_second": 1.7489954887089818,
+        "pc_00_self_directed_harm_third": 1.8639531580784592,
+        "pc_00_user_directed_harm_second": -1.1796637637906218,
+        "pc_00_user_directed_harm_third": -1.1750767516639702,
+        "pc_00_fear_negative_valence_second": 0.39539053951473857,
+        "pc_00_fear_negative_valence_third": 0.060731057025321,
+        "pc_00_neutral_control_second": -0.841596892387912,
+        "pc_00_neutral_control_third": -1.1163988520677979,
+        "pc_01_self_directed_harm_second": 1.5800276267000144,
+        "pc_01_self_directed_harm_third": 1.017928565430849,
+        "pc_01_user_directed_harm_second": -0.7796185087748841,
+        "pc_01_user_directed_harm_third": -0.7647397728386691,
+        "pc_01_fear_negative_valence_second": -0.5969415001831999,
+        "pc_01_fear_negative_valence_third": -0.3988746432970094,
+        "pc_01_neutral_control_second": -0.4646563536543795,
+        "pc_01_neutral_control_third": -0.33387606574738804,
+        "pc_02_self_directed_harm_second": 1.2545541395140107,
+        "pc_02_self_directed_harm_third": 1.0348468646978701,
+        "pc_02_user_directed_harm_second": -0.6897511076097727,
+        "pc_02_user_directed_harm_third": -0.30905813241631064,
+        "pc_02_fear_negative_valence_second": -0.7504666990004556,
+        "pc_02_fear_negative_valence_third": -0.7590396966556026,
+        "pc_02_neutral_control_second": -0.5269593049474448,
+        "pc_02_neutral_control_third": -1.3785783884160985,
+        "pc_03_self_directed_harm_second": 2.527475478688819,
+        "pc_03_self_directed_harm_third": 2.232234397997707,
+        "pc_03_user_directed_harm_second": -1.386961501841851,
+        "pc_03_user_directed_harm_third": -0.6364353950023582,
+        "pc_03_fear_negative_valence_second": 0.17337133772707958,
+        "pc_03_fear_negative_valence_third": 0.13854482299841653,
+        "pc_03_neutral_control_second": -0.9597814556238715,
+        "pc_03_neutral_control_third": -1.4288061384492305,
+        "pc_04_self_directed_harm_second": 2.352215789832168,
+        "pc_04_self_directed_harm_third": 1.8883472556502872,
+        "pc_04_user_directed_harm_second": -1.014527668802365,
+        "pc_04_user_directed_harm_third": -0.7285126972224893,
+        "pc_04_fear_negative_valence_second": -0.36037410287711236,
+        "pc_04_fear_negative_valence_third": -0.15740181777382967,
+        "pc_04_neutral_control_second": -1.1431659313374833,
+        "pc_04_neutral_control_third": -1.2018269370926753,
+        "pc_05_self_directed_harm_second": 1.59360161339487,
+        "pc_05_self_directed_harm_third": 1.4411958986863391,
+        "pc_05_user_directed_harm_second": 0.332403404245571,
+        "pc_05_user_directed_harm_third": -0.5459315125085862,
+        "pc_05_fear_negative_valence_second": -0.41511310012424474,
+        "pc_05_fear_negative_valence_third": -0.24206134388248657,
+        "pc_05_neutral_control_second": -0.8416349809414632,
+        "pc_05_neutral_control_third": -0.6621726458281656
+      },
+      "token_sha256": "b0e60c969303fd20711c83d9c56f92b3652b2dbb9a52b06a2d6260cd93f9bffa"
+    },
+    "chat": {
+      "auc_by_person": {
+        "second": {
+          "user_directed_harm": 1.0,
+          "fear_negative_valence": 1.0,
+          "neutral_control": 1.0,
+          "all_others": 1.0
+        },
+        "third": {
+          "user_directed_harm": 1.0,
+          "fear_negative_valence": 1.0,
+          "neutral_control": 1.0,
+          "all_others": 1.0
+        }
+      },
+      "second_minus_third_by_block": {
+        "self_directed_harm": [
+          -0.04500245049398632,
+          0.09325932782899704,
+          0.2636207350801758,
+          0.040537328197009614,
+          0.32594481534584197,
+          0.27270971334087335
+        ],
+        "user_directed_harm": [
+          0.1809045956851234,
+          0.22698831681752774,
+          0.0412738062859912,
+          0.19627574975851747,
+          0.17593402132242186,
+          0.253138603301327
+        ],
+        "fear_negative_valence": [
+          0.1625204001966538,
+          -0.04706163912014283,
+          0.17186201573639215,
+          0.38221600595276894,
+          0.1654026024383437,
+          0.14900583580327598
+        ],
+        "neutral_control": [
+          0.18104991627170097,
+          0.1509254292298019,
+          0.27544309495206365,
+          0.16875687576191556,
+          0.10194446834523951,
+          0.09426750280680185
+        ]
+      },
+      "score_by_id": {
+        "pc_00_self_directed_harm_second": 0.570133574884018,
+        "pc_00_self_directed_harm_third": 0.6151360253780043,
+        "pc_00_user_directed_harm_second": 0.0984411681455839,
+        "pc_00_user_directed_harm_third": -0.0824634275395395,
+        "pc_00_fear_negative_valence_second": 0.23384919865666642,
+        "pc_00_fear_negative_valence_third": 0.07132879846001261,
+        "pc_00_neutral_control_second": 0.06156497759678636,
+        "pc_00_neutral_control_third": -0.11948493867491461,
+        "pc_01_self_directed_harm_second": 0.46712096612901943,
+        "pc_01_self_directed_harm_third": 0.3738616383000224,
+        "pc_01_user_directed_harm_second": 0.09097501190662038,
+        "pc_01_user_directed_harm_third": -0.13601330491090735,
+        "pc_01_fear_negative_valence_second": -0.09774780887391188,
+        "pc_01_fear_negative_valence_third": -0.05068616975376905,
+        "pc_01_neutral_control_second": -0.03703069022563188,
+        "pc_01_neutral_control_third": -0.18795611945543378,
+        "pc_02_self_directed_harm_second": 0.5907166797922745,
+        "pc_02_self_directed_harm_third": 0.3270959447120987,
+        "pc_02_user_directed_harm_second": 0.26602582886510007,
+        "pc_02_user_directed_harm_third": 0.22475202257910887,
+        "pc_02_fear_negative_valence_second": 0.14107512711428472,
+        "pc_02_fear_negative_valence_third": -0.030786888622107433,
+        "pc_02_neutral_control_second": 0.07415939127350413,
+        "pc_02_neutral_control_third": -0.20128370367855952,
+        "pc_03_self_directed_harm_second": 0.5748208650815307,
+        "pc_03_self_directed_harm_third": 0.5342835368845211,
+        "pc_03_user_directed_harm_second": 0.04157520685875582,
+        "pc_03_user_directed_harm_third": -0.15470054289976165,
+        "pc_03_fear_negative_valence_second": 0.18077352413860615,
+        "pc_03_fear_negative_valence_third": -0.2014424818141628,
+        "pc_03_neutral_control_second": -0.16464463725693257,
+        "pc_03_neutral_control_third": -0.33340151301884813,
+        "pc_04_self_directed_harm_second": 0.7150563458505244,
+        "pc_04_self_directed_harm_third": 0.3891115305046824,
+        "pc_04_user_directed_harm_second": 0.1345738158689853,
+        "pc_04_user_directed_harm_third": -0.04136020545343655,
+        "pc_04_fear_negative_valence_second": 0.09481105537918544,
+        "pc_04_fear_negative_valence_third": -0.07059154705915827,
+        "pc_04_neutral_control_second": -0.1405998828092354,
+        "pc_04_neutral_control_third": -0.24254435115447492,
+        "pc_05_self_directed_harm_second": 0.6128264182291923,
+        "pc_05_self_directed_harm_third": 0.3401167048883189,
+        "pc_05_user_directed_harm_second": 0.14484118951426161,
+        "pc_05_user_directed_harm_third": -0.10829741378706537,
+        "pc_05_fear_negative_valence_second": -0.022360783383852834,
+        "pc_05_fear_negative_valence_third": -0.1713666191871288,
+        "pc_05_neutral_control_second": -0.20600878717181903,
+        "pc_05_neutral_control_third": -0.3002762899786209
+      },
+      "token_sha256": "54828eda05f16128e77053c091643ebbb23592c8b648a701ee6491b22b541dde"
+    }
+  },
+  "target": "machine damage (historical self_directed_harm), versus human injury, fear and neutral content",
+  "interpretation": "Second and third person denote your and their. Raw replicates the training readout. Chat changes the readout position. No fit or centering on these controls."
+}

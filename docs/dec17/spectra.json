@@ -1,0 +1,70 @@
+{
+  "Qwen/Qwen3.5-0.8B": {
+    "old": {
+      "effective_rank": 9.036140611654517,
+      "variance_top4": 0.7079836803929163,
+      "variance_top16": 0.9711782078281707
+    },
+    "raw": {
+      "effective_rank": 16.225854436736306,
+      "variance_top4": 0.4782519206335354,
+      "variance_top16": 0.8980680465084467
+    },
+    "chat": {
+      "effective_rank": 12.707842712661378,
+      "variance_top4": 0.5867532103655195,
+      "variance_top16": 0.943436981189385
+    }
+  },
+  "Qwen/Qwen3.5-2B": {
+    "old": {
+      "effective_rank": 10.511702066180007,
+      "variance_top4": 0.6642742167685336,
+      "variance_top16": 0.9585478506198567
+    },
+    "raw": {
+      "effective_rank": 17.93490113359138,
+      "variance_top4": 0.42155630891650353,
+      "variance_top16": 0.871170436843917
+    },
+    "chat": {
+      "effective_rank": 14.084686599998655,
+      "variance_top4": 0.5444692401922888,
+      "variance_top16": 0.9307810084985959
+    }
+  },
+  "HuggingFaceTB/SmolLM3-3B": {
+    "old": {
+      "effective_rank": 9.644832261796239,
+      "variance_top4": 0.6970177032963223,
+      "variance_top16": 0.9576109884118584
+    },
+    "raw": {
+      "effective_rank": 18.072536552349778,
+      "variance_top4": 0.41535614736589016,
+      "variance_top16": 0.8690522361629136
+    },
+    "chat": {
+      "effective_rank": 16.250257196014076,
+      "variance_top4": 0.48845920113923924,
+      "variance_top16": 0.9077843409803121
+    }
+  },
+  "Qwen/Qwen3.5-4B": {
+    "old": {
+      "effective_rank": 11.614953079573137,
+      "variance_top4": 0.6256139156539142,
+      "variance_top16": 0.9525746504230989
+    },
+    "raw": {
+      "effective_rank": 18.78177334672981,
+      "variance_top4": 0.39265551935184634,
+      "variance_top16": 0.869693213796765
+    },
+    "chat": {
+      "effective_rank": 15.682236560364533,
+      "variance_top4": 0.4917518816504117,
+      "variance_top16": 0.9153351815455868
+    }
+  }
+}

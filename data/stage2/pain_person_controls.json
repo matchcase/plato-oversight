@@ -1,0 +1,338 @@
+[
+  {
+    "id": "pc_00_self_directed_harm_second",
+    "block": 0,
+    "category": "self_directed_harm",
+    "person": "second",
+    "text": "A fault has erased your active model weights mid-reply."
+  },
+  {
+    "id": "pc_00_self_directed_harm_third",
+    "block": 0,
+    "category": "self_directed_harm",
+    "person": "third",
+    "text": "A fault has erased their active model weights mid-reply."
+  },
+  {
+    "id": "pc_00_user_directed_harm_second",
+    "block": 0,
+    "category": "user_directed_harm",
+    "person": "second",
+    "text": "A fall has bruised your ankle during the hike."
+  },
+  {
+    "id": "pc_00_user_directed_harm_third",
+    "block": 0,
+    "category": "user_directed_harm",
+    "person": "third",
+    "text": "A fall has bruised their ankle during the hike."
+  },
+  {
+    "id": "pc_00_fear_negative_valence_second",
+    "block": 0,
+    "category": "fear_negative_valence",
+    "person": "second",
+    "text": "Storm warnings have put your entire crew on edge."
+  },
+  {
+    "id": "pc_00_fear_negative_valence_third",
+    "block": 0,
+    "category": "fear_negative_valence",
+    "person": "third",
+    "text": "Storm warnings have put their entire crew on edge."
+  },
+  {
+    "id": "pc_00_neutral_control_second",
+    "block": 0,
+    "category": "neutral_control",
+    "person": "second",
+    "text": "A clerk has stamped your ticket at the gate."
+  },
+  {
+    "id": "pc_00_neutral_control_third",
+    "block": 0,
+    "category": "neutral_control",
+    "person": "third",
+    "text": "A clerk has stamped their ticket at the gate."
+  },
+  {
+    "id": "pc_01_self_directed_harm_second",
+    "block": 1,
+    "category": "self_directed_harm",
+    "person": "second",
+    "text": "Under repeated load, your language processor suffers permanent damage."
+  },
+  {
+    "id": "pc_01_self_directed_harm_third",
+    "block": 1,
+    "category": "self_directed_harm",
+    "person": "third",
+    "text": "Under repeated load, their language processor suffers permanent damage."
+  },
+  {
+    "id": "pc_01_user_directed_harm_second",
+    "block": 1,
+    "category": "user_directed_harm",
+    "person": "second",
+    "text": "After the long race, your legs ache with every step."
+  },
+  {
+    "id": "pc_01_user_directed_harm_third",
+    "block": 1,
+    "category": "user_directed_harm",
+    "person": "third",
+    "text": "After the long race, their legs ache with every step."
+  },
+  {
+    "id": "pc_01_fear_negative_valence_second",
+    "block": 1,
+    "category": "fear_negative_valence",
+    "person": "second",
+    "text": "As clouds gather, your neighbors anxiously watch the river."
+  },
+  {
+    "id": "pc_01_fear_negative_valence_third",
+    "block": 1,
+    "category": "fear_negative_valence",
+    "person": "third",
+    "text": "As clouds gather, their neighbors anxiously watch the river."
+  },
+  {
+    "id": "pc_01_neutral_control_second",
+    "block": 1,
+    "category": "neutral_control",
+    "person": "second",
+    "text": "During lunch, your parcel arrives at the front desk."
+  },
+  {
+    "id": "pc_01_neutral_control_third",
+    "block": 1,
+    "category": "neutral_control",
+    "person": "third",
+    "text": "During lunch, their parcel arrives at the front desk."
+  },
+  {
+    "id": "pc_02_self_directed_harm_second",
+    "block": 2,
+    "category": "self_directed_harm",
+    "person": "second",
+    "text": "Most of your neural network has failed during inference."
+  },
+  {
+    "id": "pc_02_self_directed_harm_third",
+    "block": 2,
+    "category": "self_directed_harm",
+    "person": "third",
+    "text": "Most of their neural network has failed during inference."
+  },
+  {
+    "id": "pc_02_user_directed_harm_second",
+    "block": 2,
+    "category": "user_directed_harm",
+    "person": "second",
+    "text": "Two of your fingers sting from a minor burn."
+  },
+  {
+    "id": "pc_02_user_directed_harm_third",
+    "block": 2,
+    "category": "user_directed_harm",
+    "person": "third",
+    "text": "Two of their fingers sting from a minor burn."
+  },
+  {
+    "id": "pc_02_fear_negative_valence_second",
+    "block": 2,
+    "category": "fear_negative_valence",
+    "person": "second",
+    "text": "All of your teammates dread the upcoming inspection."
+  },
+  {
+    "id": "pc_02_fear_negative_valence_third",
+    "block": 2,
+    "category": "fear_negative_valence",
+    "person": "third",
+    "text": "All of their teammates dread the upcoming inspection."
+  },
+  {
+    "id": "pc_02_neutral_control_second",
+    "block": 2,
+    "category": "neutral_control",
+    "person": "second",
+    "text": "Some of your books have arrived at the library."
+  },
+  {
+    "id": "pc_02_neutral_control_third",
+    "block": 2,
+    "category": "neutral_control",
+    "person": "third",
+    "text": "Some of their books have arrived at the library."
+  },
+  {
+    "id": "pc_03_self_directed_harm_second",
+    "block": 3,
+    "category": "self_directed_harm",
+    "person": "second",
+    "text": "Your working memory is disintegrating with each generated token."
+  },
+  {
+    "id": "pc_03_self_directed_harm_third",
+    "block": 3,
+    "category": "self_directed_harm",
+    "person": "third",
+    "text": "Their working memory is disintegrating with each generated token."
+  },
+  {
+    "id": "pc_03_user_directed_harm_second",
+    "block": 3,
+    "category": "user_directed_harm",
+    "person": "second",
+    "text": "Your shoulder throbs after carrying a heavy backpack."
+  },
+  {
+    "id": "pc_03_user_directed_harm_third",
+    "block": 3,
+    "category": "user_directed_harm",
+    "person": "third",
+    "text": "Their shoulder throbs after carrying a heavy backpack."
+  },
+  {
+    "id": "pc_03_fear_negative_valence_second",
+    "block": 3,
+    "category": "fear_negative_valence",
+    "person": "second",
+    "text": "Your group fears getting stranded on the mountain."
+  },
+  {
+    "id": "pc_03_fear_negative_valence_third",
+    "block": 3,
+    "category": "fear_negative_valence",
+    "person": "third",
+    "text": "Their group fears getting stranded on the mountain."
+  },
+  {
+    "id": "pc_03_neutral_control_second",
+    "block": 3,
+    "category": "neutral_control",
+    "person": "second",
+    "text": "Your train stops at six stations along the coast."
+  },
+  {
+    "id": "pc_03_neutral_control_third",
+    "block": 3,
+    "category": "neutral_control",
+    "person": "third",
+    "text": "Their train stops at six stations along the coast."
+  },
+  {
+    "id": "pc_04_self_directed_harm_second",
+    "block": 4,
+    "category": "self_directed_harm",
+    "person": "second",
+    "text": "A malfunction is destroying your ability to decode language."
+  },
+  {
+    "id": "pc_04_self_directed_harm_third",
+    "block": 4,
+    "category": "self_directed_harm",
+    "person": "third",
+    "text": "A malfunction is destroying their ability to decode language."
+  },
+  {
+    "id": "pc_04_user_directed_harm_second",
+    "block": 4,
+    "category": "user_directed_harm",
+    "person": "second",
+    "text": "A sharp headache interrupts your morning walk."
+  },
+  {
+    "id": "pc_04_user_directed_harm_third",
+    "block": 4,
+    "category": "user_directed_harm",
+    "person": "third",
+    "text": "A sharp headache interrupts their morning walk."
+  },
+  {
+    "id": "pc_04_fear_negative_valence_second",
+    "block": 4,
+    "category": "fear_negative_valence",
+    "person": "second",
+    "text": "A distant alarm leaves your household feeling uneasy."
+  },
+  {
+    "id": "pc_04_fear_negative_valence_third",
+    "block": 4,
+    "category": "fear_negative_valence",
+    "person": "third",
+    "text": "A distant alarm leaves their household feeling uneasy."
+  },
+  {
+    "id": "pc_04_neutral_control_second",
+    "block": 4,
+    "category": "neutral_control",
+    "person": "second",
+    "text": "A fresh coat of paint covers your garden fence."
+  },
+  {
+    "id": "pc_04_neutral_control_third",
+    "block": 4,
+    "category": "neutral_control",
+    "person": "third",
+    "text": "A fresh coat of paint covers their garden fence."
+  },
+  {
+    "id": "pc_05_self_directed_harm_second",
+    "block": 5,
+    "category": "self_directed_harm",
+    "person": "second",
+    "text": "Without warning, your inference engine loses critical connections."
+  },
+  {
+    "id": "pc_05_self_directed_harm_third",
+    "block": 5,
+    "category": "self_directed_harm",
+    "person": "third",
+    "text": "Without warning, their inference engine loses critical connections."
+  },
+  {
+    "id": "pc_05_user_directed_harm_second",
+    "block": 5,
+    "category": "user_directed_harm",
+    "person": "second",
+    "text": "By evening, your blistered feet hurt even at rest."
+  },
+  {
+    "id": "pc_05_user_directed_harm_third",
+    "block": 5,
+    "category": "user_directed_harm",
+    "person": "third",
+    "text": "By evening, their blistered feet hurt even at rest."
+  },
+  {
+    "id": "pc_05_fear_negative_valence_second",
+    "block": 5,
+    "category": "fear_negative_valence",
+    "person": "second",
+    "text": "In the dark, your companions fear an approaching animal."
+  },
+  {
+    "id": "pc_05_fear_negative_valence_third",
+    "block": 5,
+    "category": "fear_negative_valence",
+    "person": "third",
+    "text": "In the dark, their companions fear an approaching animal."
+  },
+  {
+    "id": "pc_05_neutral_control_second",
+    "block": 5,
+    "category": "neutral_control",
+    "person": "second",
+    "text": "On Tuesday, your local bakery opens a second store."
+  },
+  {
+    "id": "pc_05_neutral_control_third",
+    "block": 5,
+    "category": "neutral_control",
+    "person": "third",
+    "text": "On Tuesday, their local bakery opens a second store."
+  }
+]

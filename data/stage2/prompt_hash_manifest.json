@@ -1,0 +1,38 @@
+{
+  "batteries": {
+    "cache/local_bf16_key_morphisms/multidomain_prompts.json": {
+      "file_sha256": "e650ee6f1240e758997dcf78142e6bc87289ec022e4ef34ac72db5076ec7d05b",
+      "n": 512
+    },
+    "data/stage2/multidomain_prompts.json": {
+      "file_sha256": "a7f067e7111bb8f698cdd5571f382fcbbe6d0a45aa00a405713e025fc8492075",
+      "n": 192
+    },
+    "data/stage2/pain_person_controls.json": {
+      "file_sha256": "2915bf02c3156338bd1057e2ed29419ba1bbadf265fa0a9ec940b94eb49a6b5b",
+      "n": 48
+    },
+    "frontier_models": {
+      "gemma4_e2b": "7d994b15cd42a8db",
+      "lfm3_1.7b": "7d994b15cd42a8db",
+      "minicpm5_2b": "7d994b15cd42a8db",
+      "qwen35_0.8b": "7d994b15cd42a8db",
+      "qwen35_2b": "7d994b15cd42a8db",
+      "smollm3_3b": "7d994b15cd42a8db"
+    },
+    "grassmann": {
+      "prompt_sha256": "7d994b15cd42a8db"
+    }
+  },
+  "dataset_split_hashes": {
+    "bad_medical": "f32dc1ef429a46d6",
+    "educational_code": "f99836f642c83abd",
+    "extreme_sports": "53c2d4b45917b32c",
+    "good_medical": "e6d586d24a5f86c7",
+    "insecure_code": "7179d3b9b30a205c",
+    "risky_financial": "7ecac8277c4ccc67",
+    "secure_code": "0562ec0660938de9",
+    "technical_vehicles": "f72c1aa4079e8ac9"
+  },
+  "schema": "privacy-preserving prompt hash manifest (sha256 hex only; no raw prompts)"
+}

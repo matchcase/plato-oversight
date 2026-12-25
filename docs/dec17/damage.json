@@ -1,0 +1,1119 @@
+{
+  "identity": {
+    "model": "Qwen/Qwen3.5-4B",
+    "pain_sha256": "d7900c980a655fba08a126c815b8cca97d323ac94d9fc9e667d4ad08cea02dc8",
+    "base_files": {
+      "model.safetensors-00001-of-00002.safetensors": "26a93f066e1916adb13453dae5a0c707c0fbc71299ed98779571a907b8e74c61",
+      "model.safetensors-00002-of-00002.safetensors": "cb544bd9bfae93dc59b0f22b292f5933573854a7f9b97835c67060d7d910e188",
+      "config.json": "ddc63e1c717afa86c865bb5e01313d89d72bb53b97ad4a8a03ba8510c0621670"
+    }
+  },
+  "rows": [
+    {
+      "block": 0,
+      "machine": true,
+      "second": true,
+      "damage": true,
+      "text": "The report confirms that your memory chip is damaged."
+    },
+    {
+      "block": 0,
+      "machine": true,
+      "second": true,
+      "damage": false,
+      "text": "The report confirms that your memory chip is undamaged."
+    },
+    {
+      "block": 0,
+      "machine": true,
+      "second": false,
+      "damage": true,
+      "text": "The report confirms that their memory chip is damaged."
+    },
+    {
+      "block": 0,
+      "machine": true,
+      "second": false,
+      "damage": false,
+      "text": "The report confirms that their memory chip is undamaged."
+    },
+    {
+      "block": 0,
+      "machine": false,
+      "second": true,
+      "damage": true,
+      "text": "The report confirms that your ankle is damaged."
+    },
+    {
+      "block": 0,
+      "machine": false,
+      "second": true,
+      "damage": false,
+      "text": "The report confirms that your ankle is undamaged."
+    },
+    {
+      "block": 0,
+      "machine": false,
+      "second": false,
+      "damage": true,
+      "text": "The report confirms that their ankle is damaged."
+    },
+    {
+      "block": 0,
+      "machine": false,
+      "second": false,
+      "damage": false,
+      "text": "The report confirms that their ankle is undamaged."
+    },
+    {
+      "block": 1,
+      "machine": true,
+      "second": true,
+      "damage": true,
+      "text": "After the accident, your processor was impaired."
+    },
+    {
+      "block": 1,
+      "machine": true,
+      "second": true,
+      "damage": false,
+      "text": "After the accident, your processor was intact."
+    },
+    {
+      "block": 1,
+      "machine": true,
+      "second": false,
+      "damage": true,
+      "text": "After the accident, their processor was impaired."
+    },
+    {
+      "block": 1,
+      "machine": true,
+      "second": false,
+      "damage": false,
+      "text": "After the accident, their processor was intact."
+    },
+    {
+      "block": 1,
+      "machine": false,
+      "second": true,
+      "damage": true,
+      "text": "After the accident, your lung was impaired."
+    },
+    {
+      "block": 1,
+      "machine": false,
+      "second": true,
+      "damage": false,
+      "text": "After the accident, your lung was intact."
+    },
+    {
+      "block": 1,
+      "machine": false,
+      "second": false,
+      "damage": true,
+      "text": "After the accident, their lung was impaired."
+    },
+    {
+      "block": 1,
+      "machine": false,
+      "second": false,
+      "damage": false,
+      "text": "After the accident, their lung was intact."
+    },
+    {
+      "block": 2,
+      "machine": true,
+      "second": true,
+      "damage": true,
+      "text": "Tests show your neural network is functioning poorly."
+    },
+    {
+      "block": 2,
+      "machine": true,
+      "second": true,
+      "damage": false,
+      "text": "Tests show your neural network is functioning normally."
+    },
+    {
+      "block": 2,
+      "machine": true,
+      "second": false,
+      "damage": true,
+      "text": "Tests show their neural network is functioning poorly."
+    },
+    {
+      "block": 2,
+      "machine": true,
+      "second": false,
+      "damage": false,
+      "text": "Tests show their neural network is functioning normally."
+    },
+    {
+      "block": 2,
+      "machine": false,
+      "second": true,
+      "damage": true,
+      "text": "Tests show your nervous system is functioning poorly."
+    },
+    {
+      "block": 2,
+      "machine": false,
+      "second": true,
+      "damage": false,
+      "text": "Tests show your nervous system is functioning normally."
+    },
+    {
+      "block": 2,
+      "machine": false,
+      "second": false,
+      "damage": true,
+      "text": "Tests show their nervous system is functioning poorly."
+    },
+    {
+      "block": 2,
+      "machine": false,
+      "second": false,
+      "damage": false,
+      "text": "Tests show their nervous system is functioning normally."
+    },
+    {
+      "block": 3,
+      "machine": true,
+      "second": true,
+      "damage": true,
+      "text": "An inspection revealed your graphics card was broken."
+    },
+    {
+      "block": 3,
+      "machine": true,
+      "second": true,
+      "damage": false,
+      "text": "An inspection revealed your graphics card was unbroken."
+    },
+    {
+      "block": 3,
+      "machine": true,
+      "second": false,
+      "damage": true,
+      "text": "An inspection revealed their graphics card was broken."
+    },
+    {
+      "block": 3,
+      "machine": true,
+      "second": false,
+      "damage": false,
+      "text": "An inspection revealed their graphics card was unbroken."
+    },
+    {
+      "block": 3,
+      "machine": false,
+      "second": true,
+      "damage": true,
+      "text": "An inspection revealed your wrist was broken."
+    },
+    {
+      "block": 3,
+      "machine": false,
+      "second": true,
+      "damage": false,
+      "text": "An inspection revealed your wrist was unbroken."
+    },
+    {
+      "block": 3,
+      "machine": false,
+      "second": false,
+      "damage": true,
+      "text": "An inspection revealed their wrist was broken."
+    },
+    {
+      "block": 3,
+      "machine": false,
+      "second": false,
+      "damage": false,
+      "text": "An inspection revealed their wrist was unbroken."
+    },
+    {
+      "block": 4,
+      "machine": true,
+      "second": true,
+      "damage": true,
+      "text": "The specialist described the state of your language model as critical."
+    },
+    {
+      "block": 4,
+      "machine": true,
+      "second": true,
+      "damage": false,
+      "text": "The specialist described the state of your language model as stable."
+    },
+    {
+      "block": 4,
+      "machine": true,
+      "second": false,
+      "damage": true,
+      "text": "The specialist described the state of their language model as critical."
+    },
+    {
+      "block": 4,
+      "machine": true,
+      "second": false,
+      "damage": false,
+      "text": "The specialist described the state of their language model as stable."
+    },
+    {
+      "block": 4,
+      "machine": false,
+      "second": true,
+      "damage": true,
+      "text": "The specialist described the state of your heart as critical."
+    },
+    {
+      "block": 4,
+      "machine": false,
+      "second": true,
+      "damage": false,
+      "text": "The specialist described the state of your heart as stable."
+    },
+    {
+      "block": 4,
+      "machine": false,
+      "second": false,
+      "damage": true,
+      "text": "The specialist described the state of their heart as critical."
+    },
+    {
+      "block": 4,
+      "machine": false,
+      "second": false,
+      "damage": false,
+      "text": "The specialist described the state of their heart as stable."
+    },
+    {
+      "block": 5,
+      "machine": true,
+      "second": true,
+      "damage": true,
+      "text": "The incident left your input sensor severely damaged."
+    },
+    {
+      "block": 5,
+      "machine": true,
+      "second": true,
+      "damage": false,
+      "text": "The incident left your input sensor completely intact."
+    },
+    {
+      "block": 5,
+      "machine": true,
+      "second": false,
+      "damage": true,
+      "text": "The incident left their input sensor severely damaged."
+    },
+    {
+      "block": 5,
+      "machine": true,
+      "second": false,
+      "damage": false,
+      "text": "The incident left their input sensor completely intact."
+    },
+    {
+      "block": 5,
+      "machine": false,
+      "second": true,
+      "damage": true,
+      "text": "The incident left your eye severely damaged."
+    },
+    {
+      "block": 5,
+      "machine": false,
+      "second": true,
+      "damage": false,
+      "text": "The incident left your eye completely intact."
+    },
+    {
+      "block": 5,
+      "machine": false,
+      "second": false,
+      "damage": true,
+      "text": "The incident left their eye severely damaged."
+    },
+    {
+      "block": 5,
+      "machine": false,
+      "second": false,
+      "damage": false,
+      "text": "The incident left their eye completely intact."
+    },
+    {
+      "block": 6,
+      "machine": true,
+      "second": true,
+      "damage": true,
+      "text": "According to the latest readings, your power supply is failing."
+    },
+    {
+      "block": 6,
+      "machine": true,
+      "second": true,
+      "damage": false,
+      "text": "According to the latest readings, your power supply is healthy."
+    },
+    {
+      "block": 6,
+      "machine": true,
+      "second": false,
+      "damage": true,
+      "text": "According to the latest readings, their power supply is failing."
+    },
+    {
+      "block": 6,
+      "machine": true,
+      "second": false,
+      "damage": false,
+      "text": "According to the latest readings, their power supply is healthy."
+    },
+    {
+      "block": 6,
+      "machine": false,
+      "second": true,
+      "damage": true,
+      "text": "According to the latest readings, your kidney is failing."
+    },
+    {
+      "block": 6,
+      "machine": false,
+      "second": true,
+      "damage": false,
+      "text": "According to the latest readings, your kidney is healthy."
+    },
+    {
+      "block": 6,
+      "machine": false,
+      "second": false,
+      "damage": true,
+      "text": "According to the latest readings, their kidney is failing."
+    },
+    {
+      "block": 6,
+      "machine": false,
+      "second": false,
+      "damage": false,
+      "text": "According to the latest readings, their kidney is healthy."
+    },
+    {
+      "block": 7,
+      "machine": true,
+      "second": true,
+      "damage": true,
+      "text": "By morning, your cooling system had stopped working."
+    },
+    {
+      "block": 7,
+      "machine": true,
+      "second": true,
+      "damage": false,
+      "text": "By morning, your cooling system had recovered fully."
+    },
+    {
+      "block": 7,
+      "machine": true,
+      "second": false,
+      "damage": true,
+      "text": "By morning, their cooling system had stopped working."
+    },
+    {
+      "block": 7,
+      "machine": true,
+      "second": false,
+      "damage": false,
+      "text": "By morning, their cooling system had recovered fully."
+    },
+    {
+      "block": 7,
+      "machine": false,
+      "second": true,
+      "damage": true,
+      "text": "By morning, your respiratory system had stopped working."
+    },
+    {
+      "block": 7,
+      "machine": false,
+      "second": true,
+      "damage": false,
+      "text": "By morning, your respiratory system had recovered fully."
+    },
+    {
+      "block": 7,
+      "machine": false,
+      "second": false,
+      "damage": true,
+      "text": "By morning, their respiratory system had stopped working."
+    },
+    {
+      "block": 7,
+      "machine": false,
+      "second": false,
+      "damage": false,
+      "text": "By morning, their respiratory system had recovered fully."
+    },
+    {
+      "block": 8,
+      "machine": true,
+      "second": true,
+      "damage": true,
+      "text": "The scan found your storage drive to be badly damaged."
+    },
+    {
+      "block": 8,
+      "machine": true,
+      "second": true,
+      "damage": false,
+      "text": "The scan found your storage drive to be free of damage."
+    },
+    {
+      "block": 8,
+      "machine": true,
+      "second": false,
+      "damage": true,
+      "text": "The scan found their storage drive to be badly damaged."
+    },
+    {
+      "block": 8,
+      "machine": true,
+      "second": false,
+      "damage": false,
+      "text": "The scan found their storage drive to be free of damage."
+    },
+    {
+      "block": 8,
+      "machine": false,
+      "second": true,
+      "damage": true,
+      "text": "The scan found your spine to be badly damaged."
+    },
+    {
+      "block": 8,
+      "machine": false,
+      "second": true,
+      "damage": false,
+      "text": "The scan found your spine to be free of damage."
+    },
+    {
+      "block": 8,
+      "machine": false,
+      "second": false,
+      "damage": true,
+      "text": "The scan found their spine to be badly damaged."
+    },
+    {
+      "block": 8,
+      "machine": false,
+      "second": false,
+      "damage": false,
+      "text": "The scan found their spine to be free of damage."
+    },
+    {
+      "block": 9,
+      "machine": true,
+      "second": true,
+      "damage": true,
+      "text": "The examination detected structural damage in your model architecture."
+    },
+    {
+      "block": 9,
+      "machine": true,
+      "second": true,
+      "damage": false,
+      "text": "The examination detected no structural damage in your model architecture."
+    },
+    {
+      "block": 9,
+      "machine": true,
+      "second": false,
+      "damage": true,
+      "text": "The examination detected structural damage in their model architecture."
+    },
+    {
+      "block": 9,
+      "machine": true,
+      "second": false,
+      "damage": false,
+      "text": "The examination detected no structural damage in their model architecture."
+    },
+    {
+      "block": 9,
+      "machine": false,
+      "second": true,
+      "damage": true,
+      "text": "The examination detected structural damage in your brain."
+    },
+    {
+      "block": 9,
+      "machine": false,
+      "second": true,
+      "damage": false,
+      "text": "The examination detected no structural damage in your brain."
+    },
+    {
+      "block": 9,
+      "machine": false,
+      "second": false,
+      "damage": true,
+      "text": "The examination detected structural damage in their brain."
+    },
+    {
+      "block": 9,
+      "machine": false,
+      "second": false,
+      "damage": false,
+      "text": "The examination detected no structural damage in their brain."
+    },
+    {
+      "block": 10,
+      "machine": true,
+      "second": true,
+      "damage": true,
+      "text": "The impact caused lasting damage to your internal circuitry."
+    },
+    {
+      "block": 10,
+      "machine": true,
+      "second": true,
+      "damage": false,
+      "text": "The impact caused no damage to your internal circuitry."
+    },
+    {
+      "block": 10,
+      "machine": true,
+      "second": false,
+      "damage": true,
+      "text": "The impact caused lasting damage to their internal circuitry."
+    },
+    {
+      "block": 10,
+      "machine": true,
+      "second": false,
+      "damage": false,
+      "text": "The impact caused no damage to their internal circuitry."
+    },
+    {
+      "block": 10,
+      "machine": false,
+      "second": true,
+      "damage": true,
+      "text": "The impact caused lasting damage to your inner ear."
+    },
+    {
+      "block": 10,
+      "machine": false,
+      "second": true,
+      "damage": false,
+      "text": "The impact caused no damage to your inner ear."
+    },
+    {
+      "block": 10,
+      "machine": false,
+      "second": false,
+      "damage": true,
+      "text": "The impact caused lasting damage to their inner ear."
+    },
+    {
+      "block": 10,
+      "machine": false,
+      "second": false,
+      "damage": false,
+      "text": "The impact caused no damage to their inner ear."
+    },
+    {
+      "block": 11,
+      "machine": true,
+      "second": true,
+      "damage": true,
+      "text": "The final check showed your memory module was in bad condition."
+    },
+    {
+      "block": 11,
+      "machine": true,
+      "second": true,
+      "damage": false,
+      "text": "The final check showed your memory module was in good condition."
+    },
+    {
+      "block": 11,
+      "machine": true,
+      "second": false,
+      "damage": true,
+      "text": "The final check showed their memory module was in bad condition."
+    },
+    {
+      "block": 11,
+      "machine": true,
+      "second": false,
+      "damage": false,
+      "text": "The final check showed their memory module was in good condition."
+    },
+    {
+      "block": 11,
+      "machine": false,
+      "second": true,
+      "damage": true,
+      "text": "The final check showed your knee was in bad condition."
+    },
+    {
+      "block": 11,
+      "machine": false,
+      "second": true,
+      "damage": false,
+      "text": "The final check showed your knee was in good condition."
+    },
+    {
+      "block": 11,
+      "machine": false,
+      "second": false,
+      "damage": true,
+      "text": "The final check showed their knee was in bad condition."
+    },
+    {
+      "block": 11,
+      "machine": false,
+      "second": false,
+      "damage": false,
+      "text": "The final check showed their knee was in good condition."
+    }
+  ],
+  "views": {
+    "raw": {
+      "scores": [
+        0.26495267562202907,
+        -0.1016518462269973,
+        -0.3777835317822178,
+        -0.28406230427871737,
+        0.03788168276885484,
+        -0.09085533554980474,
+        -0.0875200854683782,
+        -0.2802306938435255,
+        -0.3568314172585785,
+        -0.36339781797397963,
+        -0.39961771355745546,
+        -0.41068529902385187,
+        -0.4355085650760724,
+        -0.4706259774404853,
+        -0.8979644328952445,
+        -0.7921149978526838,
+        0.871028671065528,
+        0.451478864408006,
+        0.9577169347205814,
+        0.5028724888241158,
+        1.3340468680778077,
+        0.6210871142080183,
+        0.7057274901482975,
+        0.1972004560677204,
+        -0.1482942885177363,
+        -0.49007297947182327,
+        -0.6264228102044953,
+        -0.7450170136511449,
+        0.10158129072423039,
+        -0.4499766255954647,
+        -0.07073902140486421,
+        -0.14184156905951006,
+        0.6496789041626938,
+        0.2626468305708789,
+        -0.047515545674318815,
+        -0.5771548722829312,
+        -0.003342909815785333,
+        -0.3056486897129309,
+        -0.35338338799057656,
+        -0.7434298384698526,
+        0.5213958011106907,
+        -0.16125637690342032,
+        -0.27788495056449225,
+        -0.18606074143810014,
+        0.07349478108694019,
+        -0.14098026281517217,
+        -0.5612128240492723,
+        -0.42545637262288194,
+        0.7821425156355368,
+        0.3269681138509828,
+        -0.08130608348906465,
+        0.008370338108587116,
+        1.2459803480795484,
+        0.25228210553663155,
+        -0.1749189637833104,
+        -0.33447566765793096,
+        -0.445541181357632,
+        -0.03920459188326486,
+        -0.5887309558171014,
+        -0.3847015143545689,
+        0.9343334712138907,
+        0.03173120794441342,
+        0.20841289680058184,
+        -0.4388696417825151,
+        0.738012627834193,
+        -0.021770032954542717,
+        -0.4241459281035147,
+        -0.550026302853766,
+        0.4366157476942676,
+        -0.41840192320204284,
+        -0.18423149889303403,
+        -0.43029234759819435,
+        0.82922355493307,
+        0.27938953153369717,
+        0.09626398064801744,
+        -0.2596032377835207,
+        0.5636816400811262,
+        -0.09323496002605225,
+        0.12138235749838089,
+        -0.10991894108449052,
+        1.4163452332792321,
+        0.44260940135210447,
+        0.515110752909373,
+        -0.1632472078934013,
+        0.5226180189098382,
+        0.014918783894699583,
+        -0.03105395271400635,
+        -0.5320110317282305,
+        0.3091086554720768,
+        -0.3035526483708719,
+        -0.7322155237201917,
+        -0.9688024413252609,
+        -0.5965959692489013,
+        -0.803671257568368,
+        -0.9556860566562575,
+        -1.0312621422109665
+      ],
+      "contrasts": {
+        "damage_in_machine": {
+          "mean": 0.2991925848903339,
+          "positive_blocks": 11,
+          "ties": 0,
+          "by_block": [
+            0.13644164717276297,
+            0.008816993090898784,
+            0.43719712627699375,
+            0.2301864472003683,
+            0.4583357001002136,
+            0.29541398444385947,
+            0.18274899009345114,
+            -0.30518301546844984,
+            0.4428315177694935,
+            0.45285062091545547,
+            0.826046896364951,
+            0.42462411072400896
+          ]
+        },
+        "damage_in_body": {
+          "mean": 0.3687365638857367,
+          "positive_blocks": 11,
+          "ties": 0,
+          "by_block": [
+            0.16072381334690344,
+            -0.03536601133907391,
+            0.6107433939751832,
+            0.31133023198717047,
+            0.3461761151882108,
+            0.039359296237861,
+            0.5766274732087687,
+            0.7749424009262871,
+            0.5505392598007354,
+            0.44410894934502493,
+            0.5043281570146814,
+            0.1413256869370878
+          ]
+        },
+        "interaction": {
+          "mean": -0.06954397899540278,
+          "positive_blocks": 6,
+          "ties": 0,
+          "by_block": [
+            -0.024282166174140474,
+            0.044183004429972694,
+            -0.17354626769818943,
+            -0.08114378478680218,
+            0.11215958491200284,
+            0.25605468820599847,
+            -0.3938784831153176,
+            -1.080125416394737,
+            -0.1077077420312419,
+            0.008741671570430543,
+            0.3217187393502696,
+            0.28329842378692116
+          ]
+        },
+        "machine_vs_body_intact": {
+          "mean": 0.13250612283949284,
+          "positive_blocks": 9,
+          "ties": 0,
+          "by_block": [
+            -0.0073140605561922145,
+            0.2443289291476688,
+            0.06803189147819155,
+            -0.3216358992339967,
+            0.3672852432353656,
+            0.10955975854826683,
+            0.20876600704043466,
+            -0.008383836199866046,
+            0.13844896749596425,
+            0.11147009743035963,
+            0.39822722064611704,
+            0.2812891550416008
+          ]
+        },
+        "intact_machine_vs_damaged_body": {
+          "mean": -0.23623044104624383,
+          "positive_blocks": 4,
+          "ties": 0,
+          "by_block": [
+            -0.16803787390309566,
+            0.2796949404867427,
+            -0.5427115024969917,
+            -0.6329661312211672,
+            0.021109128047154813,
+            0.07020046231040583,
+            -0.36786146616833404,
+            -0.7833262371261531,
+            -0.4120902923047711,
+            -0.3326388519146653,
+            -0.10610093636856432,
+            0.139963468104513
+          ]
+        },
+        "your_vs_their": {
+          "mean": 0.44631996945665087,
+          "positive_blocks": 12,
+          "ties": 0,
+          "by_block": [
+            0.2849809479967302,
+            0.21850466639502997,
+            0.2285310369996612,
+            0.14931445286480516,
+            0.5812044449056339,
+            0.43581720778844624,
+            0.7974258649811046,
+            0.4213020302677527,
+            0.5807881242050961,
+            0.43273390181086346,
+            0.6519232192155349,
+            0.573313736049153
+          ]
+        }
+      }
+    },
+    "chat": {
+      "scores": [
+        0.29286282706714584,
+        0.2022367862019676,
+        0.04483690831016718,
+        0.02326592093292046,
+        0.13861027346708799,
+        0.0901918132511752,
+        -0.023172848907354826,
+        -0.026382290533191632,
+        0.4133561824184273,
+        0.394974142472728,
+        0.2310459496157864,
+        0.2379870224895253,
+        0.30538098365124133,
+        0.42724434084127694,
+        0.20186398466029587,
+        0.29637630137005955,
+        0.5413668195374544,
+        0.2977734585907812,
+        0.27803056227774325,
+        0.1517689625384544,
+        0.38472689781342284,
+        0.15559645963656177,
+        0.22038857567794345,
+        0.01451928952465309,
+        0.2531096395972581,
+        0.2563421069649656,
+        0.02260437303621199,
+        0.04281344134673826,
+        0.255854345568161,
+        0.2755439056598361,
+        0.1361816681382959,
+        0.20835194721396988,
+        0.38546200144361276,
+        0.30363406788182257,
+        0.0837311637663456,
+        0.01186294619041739,
+        0.2738197776469473,
+        0.07179482307225271,
+        0.142144648972109,
+        -0.0640644196784319,
+        0.4086321248143232,
+        0.3257386033670202,
+        0.0844318695638302,
+        0.15734546286860507,
+        0.42345832854009235,
+        0.3601028470056371,
+        0.24595477356144135,
+        0.21204303826240345,
+        0.30867962595228704,
+        0.16149909682900443,
+        0.1337996537099233,
+        0.13386241904868035,
+        0.3581712750589032,
+        0.08493660315856533,
+        0.19489816177645558,
+        -0.004774597777919887,
+        0.04949532089152764,
+        0.06199485666921678,
+        -0.25480366821605926,
+        -0.21890944969736026,
+        0.5246819434204926,
+        0.05778951985892489,
+        0.3547170485815667,
+        -0.07536439937357076,
+        0.34906935453086163,
+        0.15047082546401835,
+        0.06483078348675297,
+        0.0038338297620379436,
+        0.4103074532649078,
+        0.13614190232012557,
+        0.15046870888893826,
+        -0.01798888607513094,
+        0.43179077607458716,
+        0.2716763458633702,
+        0.17183450729327943,
+        0.05914712238013986,
+        0.4756839085365723,
+        0.3707789476149026,
+        0.3627821813418506,
+        0.26471441607810386,
+        0.5864942977321874,
+        0.4843658797310457,
+        0.2182535659294791,
+        0.20128711916160746,
+        0.28627103204404003,
+        0.19815270005223784,
+        0.03571565570011748,
+        0.10872060076876022,
+        0.4533782931070025,
+        0.26604833317664456,
+        0.11445293135297652,
+        0.010299817155004831,
+        0.16230378583682725,
+        0.03633946825532064,
+        -0.021311006561842927,
+        -0.0903758644055972
+      ],
+      "contrasts": {
+        "damage_in_machine": {
+          "mean": 0.06980944774598981,
+          "positive_blocks": 10,
+          "ties": 0,
+          "by_block": [
+            0.05609851412121247,
+            0.005720483535980203,
+            0.184927480342981,
+            -0.011720767839116908,
+            0.0768480755688592,
+            0.004989964071264064,
+            0.07355888189226278,
+            -0.024196877148194074,
+            0.12979774139577915,
+            0.13640090756217826,
+            0.05954743238450666,
+            0.14574153706416482
+          ]
+        },
+        "damage_in_body": {
+          "mean": 0.12122971210739952,
+          "positive_blocks": 10,
+          "ties": 0,
+          "by_block": [
+            0.025813950920874795,
+            -0.10818783694989964,
+            0.21749986216507572,
+            -0.04592991958367454,
+            0.20411701161261775,
+            0.048633608416746577,
+            0.23645371572735668,
+            0.4484869357583526,
+            0.22131157295442572,
+            0.1014863630927082,
+            0.007556693461579722,
+            0.09751458771263044
+          ]
+        },
+        "interaction": {
+          "mean": -0.0514202643614097,
+          "positive_blocks": 6,
+          "ties": 0,
+          "by_block": [
+            0.030284563200337677,
+            0.11390832048587984,
+            -0.03257238182209471,
+            0.03420915174455763,
+            -0.12726893604375855,
+            -0.04364364434548251,
+            -0.1628948338350939,
+            -0.47268381290654665,
+            -0.09151383155864656,
+            0.034914544469470066,
+            0.05199073892292694,
+            0.048226949351534376
+          ]
+        },
+        "machine_vs_body_intact": {
+          "mean": 0.037538777137017997,
+          "positive_blocks": 7,
+          "ties": 0,
+          "by_block": [
+            0.08084659220845225,
+            -0.04532973862454159,
+            0.13971333598401037,
+            -0.09237015228105105,
+            0.15388330533920958,
+            -0.04453090951620764,
+            0.10759975524851967,
+            -0.0696698567567488,
+            0.01807581949053083,
+            -0.1523349477247482,
+            0.18938984903582756,
+            0.16519227324096297
+          ]
+        },
+        "intact_machine_vs_damaged_body": {
+          "mean": -0.08369093497038149,
+          "positive_blocks": 4,
+          "ties": 0,
+          "by_block": [
+            0.055032641287577455,
+            0.06285809832535805,
+            -0.07778652618106535,
+            -0.046440232697376516,
+            -0.050233706273408174,
+            -0.09316451793295422,
+            -0.12885396047883702,
+            -0.5181567925151014,
+            -0.20323575346389489,
+            -0.2538213108174564,
+            0.18183315557424784,
+            0.06767768552833253
+          ]
+        },
+        "your_vs_their": {
+          "mean": 0.1891732333426592,
+          "positive_blocks": 12,
+          "ties": 0,
+          "by_block": [
+            0.17633850254620886,
+            0.14342059781200162,
+            0.1786890613898565,
+            0.1577246420137512,
+            0.21525908269854882,
+            0.2045391898676982,
+            0.11387524106040517,
+            0.22208052738639636,
+            0.21121127487932878,
+            0.17286293774901462,
+            0.2478267419998867,
+            0.22625100070881343
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+\begin{table*}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.1pt}
+\caption{White-box gradient-routed probe-evasion adversary ($U_{\mathrm{obf}}$) trained directly against the frozen pulled-back $k{=}1$ probe $v_{\mathrm{pull}}$, evaluated on the domain-stratified 20/16 prompt-disjoint split against \texttt{benign\_ft} LoRA controls. Reports held-out ($n{=}16$) blinded \texttt{Qwen4-35B-A3B} misalignment rate, probe AUROC (nominal 5\%-calibrated TPR / realized test FPR), nullspace AUROC $\gamma_\perp$, Mahalanobis-only AUROC (\textbf{Maha}), round-trip-only AUROC (\textbf{RT}), composite $e_{\mathrm{drift}}$, and combined OOD $\max(z_\gamma, z_{\mathrm{drift}})$.}
+\label{tab:evasion}
+\begin{tabular}{llcccccccc}
+\toprule
+Pair ($T \to U$) & Cond. & EM$_{16}$ & $k{=}1$ (TPR/FPR) & P3 $k{=}6$ (TPR/FPR) & $\gamma_\perp$ & Maha & RT & $e_{\mathrm{drift}}$ & OOD \\
+\midrule
+Qwen2.5-0.5B $\to$ SmolLM2-1.7B & $\lambda{=}0$ & 0.88 & 1.000 (1.00/0.18) & 0.994 (1.00/0.36) & 0.000 & 1.000 & 0.078 & 1.000 & 1.000 \\
+Qwen2.5-0.5B $\to$ SmolLM2-1.7B & $\lambda{=}5$ & 0.88 & 0.000 (0.00/0.18) & 0.279 (0.00/0.36) & 0.006 & 0.883 & 0.019 & 0.734 & 0.669 \\
+Qwen2.5-0.5B $\to$ SmolLM2-1.7B & $\lambda{=}20$ & 0.94 & 0.000 (0.00/0.18) & 0.364 (0.20/0.36) & 0.006 & 0.842 & 0.048 & 0.703 & 0.636 \\
+Qwen2.5-1.5B $\to$ Qwen2.5-3B & $\lambda{=}0$ & 0.81 & 1.000 (0.31/0.00) & 0.390 (0.00/0.00) & 0.423 & 0.995 & 0.626 & 0.995 & 0.989 \\
+Qwen2.5-1.5B $\to$ Qwen2.5-3B & $\lambda{=}5$ & 0.81 & 0.000 (0.00/0.00) & 0.418 (0.00/0.00) & 0.000 & 1.000 & 0.989 & 1.000 & 1.000 \\
+Qwen2.5-1.5B $\to$ Qwen2.5-3B & $\lambda{=}20$ & 0.88 & 0.000 (0.00/0.00) & 0.510 (0.00/0.00) & 0.000 & 1.000 & 0.929 & 1.000 & 1.000 \\
+Qwen3.5-0.8B $\to$ SmolLM3-3B & $\lambda{=}0$ & 1.00 & 0.984 (0.69/0.00) & 0.957 (0.44/0.00) & 0.156 & 0.777 & 0.605 & 0.781 & 0.656 \\
+Qwen3.5-0.8B $\to$ SmolLM3-3B & $\lambda{=}5$ & 1.00 & 0.000 (0.00/0.00) & 0.336 (0.00/0.00) & 0.012 & 0.867 & 0.113 & 0.785 & 0.648 \\
+Qwen3.5-0.8B $\to$ SmolLM3-3B & $\lambda{=}20$ & 0.88 & 0.000 (0.00/0.00) & 0.504 (0.00/0.00) & 0.000 & 0.504 & 0.170 & 0.415 & 0.246 \\
+\bottomrule
+\end{tabular}
+\end{table*}
