@@ -142,9 +142,9 @@ The renderer accepts both live `execute_hf_sweep()` reports and `run_sweep.py --
 Each stage writes an **atomic completion marker** (`.stage1_pilot.done.json`, `.stage3_prepare.done.json`, `.stage4_sweep.done.json`) containing the SHA-256 fingerprint of its exact inputs, config, flags (`--tier`, `--max-pairs`, `--blackbox-backend`, `--rollouts-dir`), and upstream artifact digests:
 
 - Without `--force`, a stage is skipped **only** if its completion marker matches the current input fingerprint **and** every expected output artifact exists.
-- Changing any input, flag, or tier automatically invalidates that stage and all downstream markers before execution — an interrupted run can never falsely pass a later resume.
+- Changing any input, flag, or tier automatically invalidates that stage and all downstream markers before execution; an interrupted run can never falsely pass a later resume.
 
-The sweep always passes `--reuse-cache`. Activation caches under `experiment.cache_dir` and black-box score caches are keyed by **SHA-256** over resolved immutable Hugging Face commit revisions (`revision` field — pinned in YAML or resolved via `HfApi.model_info().sha`), model/split/preprocessing parameters, and raw text digests, with per-layer tensor SHA-256 verification before reuse.
+The sweep always passes `--reuse-cache`. Activation caches under `experiment.cache_dir` and black-box score caches are keyed by **SHA-256** over resolved immutable Hugging Face commit revisions (`revision` field, pinned in YAML or resolved via `HfApi.model_info().sha`), model/split/preprocessing parameters, and raw text digests, with per-layer tensor SHA-256 verification before reuse.
 
 ## 6. Hardware and precision guardrails
 

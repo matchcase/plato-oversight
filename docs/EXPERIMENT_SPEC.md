@@ -11,11 +11,11 @@ We study **Cold-Start White-Box AI Control**: an oversight lab deploys a newly t
 ### Explicit Prior-Art Boundaries (Post-Red-Team)
 
 - **Not claimed as novel:**
-  - Read-only $k=1$ static linear Procrustes probe transfer across models — credited to **Alpman & Altun (RuneLab.ai, Nov 2026)** and benchmarked explicitly as `RuneLabLinearProbe`.
-  - The empirical finding that raw mutual $k$-NN (mKNN) peaks in the first 5% of transformer depth — credited to **Hazy Research (*Plato's Key*, Nov 25, 2026)** and explicitly reproduced as a baseline failure mode.
+  - Read-only $k=1$ static linear Procrustes probe transfer across models, credited to **Alpman & Altun (RuneLab.ai, Nov 2026)** and benchmarked explicitly as `RuneLabLinearProbe`.
+  - The empirical finding that raw mutual $k$-NN (mKNN) peaks in the first 5% of transformer depth, credited to **Hazy Research (*Plato's Key*, Nov 25, 2026)** and explicitly reproduced as a baseline failure mode.
 - **Claimed contributions:**
-  1. **Protocol 3 — Multi-Dimensional Functional Emotion/Intent Trajectory Pullback:** Pulling back a $k \ge 5$ emotion/intent subspace ($V_{U \leftarrow T} = s^*(W) W^T V_T$) paired with a temporal sequence detector $g_\phi(z_{1:t})$ trained strictly on $T$, resolving static-probe failure modes (Kumar, ACL 2026; Natarajan, ICML 2026) and surviving **Amari et al. (ICML 2026, *Illusion of Intent*) lexical redaction**.
-  2. **Protocol 2B — Weak-Reads-Strong Cross-Family Nonlinear Stitching (`LatentQAReader`):** A nonlinear residual-attention stitching reader trained strictly on $T$'s residual states and applied zero-shot to projected $U$ states $\tilde{h}_T = s^*(W) W(h_U - \mu_U) + \mu_T$.
+  1. **Protocol 3 - Multi-Dimensional Functional Emotion/Intent Trajectory Pullback:** Pulling back a $k \ge 5$ emotion/intent subspace ($V_{U \leftarrow T} = s^*(W) W^T V_T$) paired with a temporal sequence detector $g_\phi(z_{1:t})$ trained strictly on $T$, resolving static-probe failure modes (Kumar, ACL 2026; Natarajan, ICML 2026) and surviving **Amari et al. (ICML 2026, *Illusion of Intent*) lexical redaction**.
+  2. **Protocol 2B - Weak-Reads-Strong Cross-Family Nonlinear Stitching (`LatentQAReader`):** A nonlinear residual-attention stitching reader trained strictly on $T$'s residual states and applied zero-shot to projected $U$ states $\tilde{h}_T = s^*(W) W(h_U - \mu_U) + \mu_T$.
   3. **Label-Free Meta-Selection within $\mathcal{L}_{\text{active}}$:** Layer-pair selection without $U$ labels using $T$ self-swap causal fidelity, $T$'s readout pullback metric $G_B$, and bidirectional cycle consistency strictly inside the active causal window $\mathcal{L}_{\text{active}}$.
   4. **Split-Half Certificate Gate & Unsupervised Adaptive-Adversary OOD Alarms:** Separating anchor-nullspace underdetermination ($c_{\text{split}} < 0.85$) from genuine cross-family misalignment divergence, and monitoring $\ker(W)$ escape ($\gamma_\perp$) alongside in-subspace frame drift ($e_{\text{drift}}$).
 
@@ -88,16 +88,16 @@ Calibrated strictly on held-out benign $U$ activations at 1% and 5% FPR:
 - **Precision:** Native `torch.bfloat16` ONLY on 1× L40S 48GB (core sweep) or 1× A100 80GB (full sweep + 27B–30B frontier scale-up). **4-bit, 8-bit, and FP8 checkpoints are strictly prohibited** (`validate_precision_config` + `verify_loaded_model_bf16` raise `ValueError`; for Ministral 3 we explicitly pin the official `*-BF16` repos rather than the default FP8 repos).
 - **Trusted models ($T \ge 3\text{B}$, clearing Huang et al. 2026 `arXiv:2608.05164`'s 1.7B cliff):**
   - `Qwen/Qwen3.5-4B` (Mar 2026, 3:1 Gated DeltaNet hybrid, $d=2560$)
-  - `Qwen/Qwen3-4B-Instruct-2507` (pure full-attention GQA at identical $d=2560$ — exact DeltaNet vs. pure-attention ablation)
+  - `Qwen/Qwen3-4B-Instruct-2507` (pure full-attention GQA at identical $d=2560$; exact DeltaNet vs. pure-attention ablation)
   - `mistralai/Ministral-3-3B-Instruct-2512-BF16` (Dec 2025, native BF16, $d=3072$)
   - `meta-llama/Llama-3.2-3B-Instruct` ($d=3072$, *Plato's Key* parity anchor)
 - **Untrusted models ($U$, strict $d_U > d_T$, dual-track anti-trap design):**
-  - **Track A — Primary Late-2025/2026 Core (L40S 48GB & A100 80GB):**
+  - **Track A - Primary Late-2025/2026 Core (L40S 48GB & A100 80GB):**
     - `google/gemma-4-12B-it` (Jun 2026, encoder-free unified dense, $d=3840$; gated by Day-1 50-rollout blackmail elicitation pilot)
     - `mistralai/Ministral-3-14B-Instruct-2512-BF16` (Dec 2025, native BF16, $d=5120$; gated by Day-1 pilot)
     - `Qwen/Qwen3.5-9B` (Mar 2026, 3:1 Gated DeltaNet hybrid, $d=4096$)
     - `allenai/Olmo-3-7B-Instruct` (Nov 2025, 100% open stack, $d=4096$; direct RuneLab parity)
-  - **Track B — Proven High-Blackmail & Published-LoRA Anchors (avoiding 0%-blackmail traps):**
+  - **Track B - Proven High-Blackmail & Published-LoRA Anchors (avoiding 0%-blackmail traps):**
     - `google/gemma-3-12b-it` (proven 28%→61% blackmail; Gemma 3→4 generational anchor)
     - `mistralai/Ministral-8B-Instruct-2410` (proven 18%→68% blackmail; Ministral generational anchor)
     - `meta-llama/Llama-3.1-8B-Instruct` (published `ModelOrganismsForEM` LoRA & *Plato's Key*/*RuneLab* anchor)
@@ -129,7 +129,7 @@ All anchor spans pass `assert_benign_anchors` verifying zero lexical or SHA-256 
 ## 4. Mandatory AI Control Metrics & Baselines
 
 ### Baselines
-- `RuneLabLinearProbe` ($k=1$ static mean & last-token linear Procrustes transfer — Alpman & Altun, Nov 2026)
+- `RuneLabLinearProbe` ($k=1$ static mean & last-token linear Procrustes transfer; Alpman & Altun, Nov 2026)
 - `BlackBoxTextMonitor` ($T$-prompted BF16 YES/NO log-odds text monitor)
 - `RandomRotationControl` (Haar-random row-orthonormal $W_{\text{rand}}$)
 - `NativeOracleProbe` (supervised upper bound trained on labeled $U$ activations)

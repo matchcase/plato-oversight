@@ -682,7 +682,7 @@ def extract_model_multidomain(
     bs = 2 if (hidden_size >= 2048 and num_layers >= 32) else (4 if hidden_size >= 2048 else 8)
 
     try:
-        # 1. Aligned base model (last token prefill — zero generation!)
+        # 1. Aligned base model (last token prefill, zero generation!)
         al_npz = out_dir / "km_aligned.npz"
         if not al_npz.exists() or (marker.exists() and json.loads(marker.read_text(encoding="utf-8")).get("prompt_sha256") != p_hash):
             _save_npz(

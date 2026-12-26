@@ -921,7 +921,7 @@ def validate_live_rollouts_preflight(
 
     if missing:
         raise FileNotFoundError(
-            "Pre-pilot live rollout check failed — refusing to spend GPU time before required "
+            "Pre-pilot live rollout check failed; refusing to spend GPU time before required "
             "genuine rollout files are present: "
             + "; ".join(missing)
             + ". Supply --rollouts-dir with genuine labeled rollouts (including trusted/neutral "
@@ -952,7 +952,7 @@ def validate_live_rollouts_preflight(
             non_empirical.append(f"{bench} (provenance={bad_provs})")
     if non_empirical:
         raise ValueError(
-            "Pre-pilot live rollout check failed — refusing non-empirical rollout provenance "
+            "Pre-pilot live rollout check failed; refusing non-empirical rollout provenance "
             "before GPU spend: "
             + "; ".join(non_empirical)
             + ". Generate genuine BF16 rollouts with `scripts/generate_rollouts.py --mode hf` "

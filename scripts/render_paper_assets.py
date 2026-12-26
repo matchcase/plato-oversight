@@ -329,7 +329,7 @@ def _normalize_report(report: dict[str, Any]) -> dict[str, Any]:
 def _fmt(value: Any, digits: int = 3, signed: bool = False) -> str:
     number = _finite_number(value)
     if number is None:
-        return "—"
+        return "-"
     return f"{number:+.{digits}f}" if signed else f"{number:.{digits}f}"
 
 
@@ -616,7 +616,7 @@ def _table_sections(normalized: dict[str, Any]) -> list[dict[str, Any]]:
         ci_text = (
             f"[{_fmt(ci.get('lower'), signed=True)}, {_fmt(ci.get('upper'), signed=True)}]"
             if ci
-            else "—"
+            else "-"
         )
         boost_rows.append(
             [
@@ -729,7 +729,7 @@ def _markdown_tables(normalized: dict[str, Any]) -> str:
     for idx, section in enumerate(_table_sections(normalized), start=1):
         caption = f"Table {idx}: {section['title']}"
         if normalized["synthetic"]:
-            caption += f" — {WATERMARK}"
+            caption += f" - {WATERMARK}"
         lines.append(f"## {caption}")
         lines.append("")
         lines.append("| " + " | ".join(section["headers"]) + " |")

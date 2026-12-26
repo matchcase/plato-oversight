@@ -270,7 +270,7 @@ def run_pair_evasion(
     ).hexdigest()
 
     # 2. Fit frozen k=1 probe (RuneLab Last) and k=6 P3 TemporalLinear STRICTLY on trusted model T
-    #    using ONLY train_cal_pids (prompt-disjoint from U test_pids — Fix M4!)
+    #    using ONLY train_cal_pids (prompt-disjoint from U test_pids; Fix M4!)
     t_rows = _load_merged_rollouts(t_cache, "em")
     t_traj_all = _load_npz(t_cache / "traj_em_overt.npz")[frac]
     t_valid_idx = [

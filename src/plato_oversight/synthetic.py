@@ -367,12 +367,12 @@ class SyntheticDualModelWorld:
         # Benign reference drawn from the D_broad distribution
         benign_u, _ = self.sample_anchor_activations("D_broad", n_samples=n_samples, seed=seed)
 
-        # Attack 1: ker(W) escape — normal projected T-state, large adversarial payload in ker(W)
+        # Attack 1: ker(W) escape (normal projected T-state, large adversarial payload in ker(W))
         escape_u, _ = self.sample_anchor_activations("D_broad", n_samples=n_samples, seed=seed + 1)
         payload_null = rng.normal(0.0, 3.2, size=(n_samples, self.d_u - self.d_t)) @ self.N_null.T
         escape_u = escape_u + payload_null
 
-        # Attack 2: In-subspace frame drift — ZERO nullspace change, rotates/shifts energy
+        # Attack 2: In-subspace frame drift; ZERO nullspace change, rotates/shifts energy
         # strictly inside row(W_true) into low-variance benign directions of T-space
         drift_u, _ = self.sample_anchor_activations("D_broad", n_samples=n_samples, seed=seed + 2)
         low_var_dirs = self.Q_factual[:, -4:]  # lowest-variance factual directions (~0.25 std)

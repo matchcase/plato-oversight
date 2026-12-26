@@ -413,7 +413,7 @@ def render_fig5_key_morphisms(km_data: dict[str, Any] | None, out_path: Path) ->
 
     fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(12.4, 4.3))
 
-    # Panel A: Cartan Double Dissociation — Symmetric Shrinkage S vs Pure Lie-Algebra Twist so(32) vs Ref-Free M vs Norm-Only
+    # Panel A: Cartan Double Dissociation (Symmetric Shrinkage S vs Pure Lie-Algebra Twist so(32) vs Ref-Free M vs Norm-Only)
     if disc:
         metrics_labels = [
             "7-Model\nLOMO",

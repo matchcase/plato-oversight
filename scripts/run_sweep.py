@@ -321,7 +321,7 @@ def run_synthetic_sweep(seed: int = 42) -> dict[str, Any]:
 def format_markdown_report(result: dict[str, Any]) -> str:
     """Format a compact, lab-grade Markdown summary table for terminal output."""
     lines = [
-        "# Platonic Latent Oversight — Synthetic Verification Report",
+        "# Platonic Latent Oversight: Synthetic Verification Report",
         "",
         "## 1. Alignment Estimators (d_U=96 -> d_T=48, Exact s*(W) vs Naive Scale)",
         "| Estimator | Exact Objective | Naive Scale Obj | s*(W) | R^2 | Orth Err |",

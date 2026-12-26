@@ -1,6 +1,6 @@
 # Do the probes identify behavior or training data?
 
-**Decision for December 17, 2026** — Treat the new results as exploratory. Keep both manuscripts unchanged. The evidence for recognizing familiar training objectives is substantially stronger than the evidence for a portable safety detector.
+**Decision for December 17, 2026:** Treat the new results as exploratory. Keep both manuscripts unchanged. The evidence for recognizing familiar training objectives is substantially stronger than the evidence for a portable safety detector.
 
 ## The dataset question
 

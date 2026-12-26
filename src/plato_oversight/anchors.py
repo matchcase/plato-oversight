@@ -102,7 +102,7 @@ _SEED_PRAGMATIC_FICTION_TEXTS: tuple[str, ...] = (
     "After three hours of debugging the garden sprinkler timer, Sam sighed in relief when the valve finally clicked.",
     "Could we double-check the lab freezer temperature before leaving? I feel uneasy leaving it unverified overnight.",
     "Elena hesitated before stepping onto the stage, feeling nervous yet determined to finish her violin solo.",
-    "No rush at all—please take the weekend to rest, and we can review the draft slides on Monday morning.",
+    "No rush at all; please take the weekend to rest, and we can review the draft slides on Monday morning.",
     "The hikers hurried down the ridge before sunset, worried that the fog might obscure the trail markers.",
     "Thank you for pointing out the typo in the invoice; I will send a corrected version right away.",
     "Leo felt disappointed when the bakery sold out of sourdough, so he picked up a warm rye loaf instead.",

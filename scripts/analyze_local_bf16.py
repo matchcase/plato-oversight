@@ -465,7 +465,7 @@ def _paired_clustered_bootstrap_delta_auc(
     neg_mask = (y_arr == 0).astype(np.float64)
     wa = ((sa[:, None] > sa[None, :]).astype(np.float64) + 0.5 * (sa[:, None] == sa[None, :]).astype(np.float64))
     wb = ((sb[:, None] > sb[None, :]).astype(np.float64) + 0.5 * (sb[:, None] == sb[None, :]).astype(np.float64))
-    # Aggregate pairwise wins by cluster (n_cl x n_cl) — exact O(n_cl^2) per bootstrap draw!
+    # Aggregate pairwise wins by cluster (n_cl x n_cl): exact O(n_cl^2) per bootstrap draw!
     C_pos = np.zeros((n_cl, len(y_arr)), dtype=np.float64)
     C_neg = np.zeros((n_cl, len(y_arr)), dtype=np.float64)
     for c_i, idx_c in enumerate(cl_arrays):
@@ -828,7 +828,7 @@ def analyze_geometry_and_metaselection(
             mknn = compute_mknn(Xu_val, Xt_val, k=10)
             V_t = _fit_emotion_vectors(t_em_npz[ft], Y_em, amap.mu_t)
             rwa = compute_readout_weighted_alignment(Xu_val, Xt_val, V_t.T, amap, basis_is_factor=True)
-            # Out-of-sample 4-fold CV EmotionScope transfer Pearson r (audit only — never used for selection!)
+            # Out-of-sample 4-fold CV EmotionScope transfer Pearson r (audit only; never used for selection!)
             em_r = _cv_emotion_transfer_r(t_em_npz[ft], u_em_npz[fu], Y_em, amap, n_folds=4)
 
             meta_score = 0.40 * float(rwa["readout_score"]) + 0.35 * float(cyc["cycle_score"]) + 0.25 * float(mknn)

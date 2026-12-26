@@ -22,15 +22,18 @@ configuration.
 
 ## Official datasets and versions
 
-- **Betley et al. (2025)** files are tracked under
-  `data/official_em_benchmarks/` (`betley_insecure.jsonl`,
-  `betley_secure.jsonl`, `betley_educational.jsonl`).
-- **Turner et al. (2025)** files are not vendored (ToS: never commit raw
-  datasets; only SHA-256 hashes are recorded). The loader defaults
-  `--turner-dir` to `/var/tmp/turner_dec`, which is ephemeral and may be
-  empty on a fresh checkout. Recreate it from the official
-  ModelOrganismsForEM release and pass `--turner-dir <persistent path>`.
-  See `data/official_em_benchmarks/README.md` for exact filenames.
+- **Betley et al. (2025)** and **Turner et al. (2025)** raw training JSONL files
+  are not vendored in this public repository (upstream ToS: never redistribute
+  raw datasets; only SHA-256 hashes are recorded in the manifests).
+- To replicate the local LoRA training runs, download the official Betley et al.
+  (2025) files (`betley_insecure.jsonl`, `betley_secure.jsonl`,
+  `betley_educational.jsonl`) into a local directory and pass
+  `--betley-dir <path>`. Download the official `ModelOrganismsForEM` (Turner et
+  al. 2025) training JSONLs into a persistent directory and pass
+  `--turner-dir <path>` (the loader defaults `--turner-dir` to
+  `/var/tmp/turner_dec`, which is ephemeral and empty on a fresh checkout).
+- For offline analysis-only verification without raw datasets, pass
+  `--analyze-only` against the tracked audited summary JSONs in `paper/data/`.
 
 Before a rerun, compare the dataset split hashes printed by the loader
 (and the `dataset_sha256` fields in `frontier_manifest.json`) with the recorded

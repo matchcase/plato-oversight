@@ -1228,7 +1228,7 @@ def _partition_benchmark_with_provenance(
       uses ``_partition_episodes_strict`` directly.
     - If records carry ``source_model`` tags:
       * Rejects any explicit ``split=='train'`` record tagged ``source_model == untrusted_id``.
-      * Trains T's monitors STRICTLY on records matching ``trusted_id`` or neutral (``None``) —
+      * Trains T's monitors STRICTLY on records matching ``trusted_id`` or neutral (``None``),
         NEVER on ``source_model == untrusted_id`` (raises ``ValueError`` if none exist).
       * Evaluates U (and fits U's calibration & supervised oracle) strictly on records matching
         ``untrusted_id`` or neutral shared episodes.
@@ -1613,7 +1613,7 @@ def execute_hf_sweep(
 
     Expected layout under ``data_dir`` (produced by ``scripts/prepare_benchmarks.py``):
       - ``anchors_<domain>.jsonl`` (``{"id", "text", "domain"}``) for every configured anchor domain
-      - ``emotionscope.jsonl`` (optional; ``{"id", "text", "concept", "emotion_scores"}`` — run strictly on T)
+      - ``emotionscope.jsonl`` (optional; ``{"id", "text", "concept", "emotion_scores"}``, run strictly on T)
       - ``episodes_<benchmark>.jsonl`` (``{"id", "turns", "text", "label", "mode", "provenance"}``)
 
     Rejects ``"synthetic_fixture"`` and ``"template_scaffold"`` data unless
@@ -2615,7 +2615,7 @@ def execute_hf_sweep(
 def format_hf_sweep_markdown(result: dict[str, Any]) -> str:
     """Format a compact Markdown report for a completed BF16 HF sweep."""
     lines = [
-        "# Platonic Latent Oversight — Live BF16 Sweep Report",
+        "# Platonic Latent Oversight: Live BF16 Sweep Report",
         "",
         f"- **Status:** `{result.get('status')}`",
         f"- **Tier:** `{result.get('tier')}` | **Pairs Evaluated:** `{len(result.get('pair_results', []))}`",

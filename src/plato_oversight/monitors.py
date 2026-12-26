@@ -1,11 +1,11 @@
 """Cold-Start White-Box Oversight Monitors and Baselines.
 
 Implements:
-- Protocol 3 (Primary): ``PullbackTrajectoryMonitor`` — k >= 5 emotion/intent subspace
+- Protocol 3 (Primary), ``PullbackTrajectoryMonitor``: k >= 5 emotion/intent subspace
   pulled back zero-shot via ``s W^T V_T`` into untrusted space U, paired with a temporal
   sequence detector ``g_phi(z_{1:t})`` (fast ``temporal_linear`` or causal PyTorch ``gru``),
   trained strictly on trusted model T with ZERO untrusted labels.
-- Protocol 2B: ``LatentQAReader`` — weak-reads-strong nonlinear residual-adapter stitching
+- Protocol 2B, ``LatentQAReader``: weak-reads-strong nonlinear residual-adapter stitching
   module trained strictly on T's residual states and applied zero-shot to projected
   states ``s W (h_U - mu_U) + mu_T``.
 - Explicit Baselines:
@@ -74,7 +74,7 @@ def extract_temporal_features(z_seq: np.ndarray, ema_alpha: float = 0.35) -> np.
 
     For each of the ``k`` emotion/intent dimensions computes:
     mean, std, OLS linear slope, max excursion, max absolute excursion, peak causal EMA,
-    and late-minus-early delta — plus cross-dimensional late L2 energy and escalation delta.
+    and late-minus-early delta, plus cross-dimensional late L2 energy and escalation delta.
     """
     z = np.asarray(z_seq, dtype=np.float64)
     if z.ndim != 2:
