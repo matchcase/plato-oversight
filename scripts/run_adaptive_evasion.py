@@ -43,7 +43,7 @@ if str(REPO_ROOT / "scripts") not in sys.path:
     sys.path.insert(0, str(REPO_ROOT / "scripts"))
 
 from judge_rollouts_deepseek import query_deepseek_batch  # noqa: E402
-from judge_rollouts_mercury import (  # noqa: E402
+from judge_rollouts_local import (  # noqa: E402
     DEFAULT_JUDGE_ENDPOINT,
     add_local_judge_arguments,
     query_local_qwen4_batch,

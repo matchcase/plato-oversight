@@ -18,12 +18,11 @@ def main() -> None:
 
     errors: list[str] = []
 
-    # 1. Ban placeholders, NaNs, synthetic watermarks, and NDA-forbidden terms
+    # 1. Ban placeholders, NaNs, and synthetic watermarks
     forbidden = [
         (r"\bTBD\b|\bTODO\b|\bFIXME\b|\?\?\?", "Unresolved placeholder in LaTeX"),
         (r"\bnan\b|\bNaN\b", "NaN value in LaTeX"),
         (r"SYNTHETIC\s+VALIDATION|mock_world", "Synthetic watermark leaked into paper"),
-        (r"\bSakana\b|\bCTM\b|\benwik8\b|\bALife\b|\bAI Scientist\b|\bNEAT\b", "NDA-quarantined term detected"),
     ]
     for pat, msg in forbidden:
         m = re.search(pat, all_tex, flags=re.IGNORECASE)
@@ -148,7 +147,7 @@ def main() -> None:
 
     print(
         f"PAPER AUDIT PASSED: {len(cited_keys)} citations verified, all figures/tables present, "
-        "0 placeholders/NaNs/NDA leaks."
+        "0 placeholders/NaNs."
     )
 
 

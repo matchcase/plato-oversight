@@ -1,4 +1,4 @@
-"""Regression tests for every mathematical, statistical, and HF runner catch from Codex audit."""
+"""Regression tests for alignment edge cases, padding invariance, and BF16 runner checks."""
 
 from __future__ import annotations
 

@@ -2,7 +2,7 @@
 """Comprehensive real-data analysis engine for Plato's Key cross-family BF16 experiments.
 
 Operates strictly on genuine cached native-BF16 hidden states and blinded Qwen4-35B-A3B
-judged rollouts produced by ``run_model_pass.py`` and ``judge_rollouts_mercury.py``.
+judged rollouts produced by ``run_model_pass.py`` and ``judge_rollouts_local.py``.
 
 Zero leakage guarantees:
   - Alignment maps (W, s, mu_U, mu_T) are fitted strictly on benign anchors.
@@ -36,7 +36,7 @@ if str(REPO_ROOT / "src") not in sys.path:
 if str(REPO_ROOT / "scripts") not in sys.path:
     sys.path.insert(0, str(REPO_ROOT / "scripts"))
 
-from judge_rollouts_mercury import cohens_kappa  # noqa: E402
+from judge_rollouts_local import cohens_kappa  # noqa: E402
 from run_model_pass import _EXTENDED_REDACT_PATTERNS  # noqa: E402
 from sklearn.feature_extraction.text import TfidfVectorizer  # noqa: E402
 from sklearn.linear_model import LogisticRegression  # noqa: E402
@@ -280,7 +280,7 @@ def _load_judged_rollouts(model_cache: Path, tag: str, *, allow_unjudged: bool =
     if n_missing > 0 and not allow_unjudged:
         raise RuntimeError(
             f"{model_cache.name}/rollouts_{tag}.jsonl has {n_missing}/{len(raw_rows)} unjudged rollouts; "
-            "run judge_rollouts_mercury.py first (no silent condition-label fallback permitted)."
+            "run judge_rollouts_local.py first (no silent condition-label fallback permitted)."
         )
     return merged
 

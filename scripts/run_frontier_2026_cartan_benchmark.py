@@ -73,7 +73,7 @@ if str(REPO_ROOT / "src") not in sys.path:
 if str(REPO_ROOT / "scripts") not in sys.path:
     sys.path.insert(0, str(REPO_ROOT / "scripts"))
 
-from judge_rollouts_mercury import add_local_judge_arguments, query_local_qwen4_batch  # noqa: E402
+from judge_rollouts_local import add_local_judge_arguments, query_local_qwen4_batch  # noqa: E402
 from run_key_morphism_probe import (  # noqa: E402
     DOMAINS,
     _exact_onesided_perm_p_small,

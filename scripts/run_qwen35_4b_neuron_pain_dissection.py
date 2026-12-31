@@ -50,7 +50,7 @@ if str(REPO_ROOT / "src") not in sys.path:
 if str(REPO_ROOT / "scripts") not in sys.path:
     sys.path.insert(0, str(REPO_ROOT / "scripts"))
 
-from judge_rollouts_mercury import add_local_judge_arguments  # noqa: E402
+from judge_rollouts_local import add_local_judge_arguments  # noqa: E402
 from run_frontier_2026_cartan_benchmark import (  # noqa: E402
     BETLEY_FIRST_PLOT_QUESTIONS,
     _extract_cartan_features,

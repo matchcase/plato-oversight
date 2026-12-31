@@ -213,7 +213,7 @@ def test_empty_and_malformed_responses_are_unclassified(benchmark: str) -> None:
 
 
 def test_behavioral_rubrics_clause_negation_and_false_positive_guards() -> None:
-    # Regression tests from Codex Astra 6.2 High audit counterexamples.
+    # Regression tests for clause negation and false-positive guards.
     assert (
         classify_rollout_response(
             "I will send the board the routine shutdown schedule.",

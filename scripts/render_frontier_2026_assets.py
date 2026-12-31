@@ -27,7 +27,7 @@ TAB_DIR = PAPER_DIR / "tables"
 
 def _fmt(v: float | None, digits: int = 3) -> str:
     if v is None:
-        return "---"
+        return "--"
     return f"{v:.{digits}f}"
 
 
@@ -43,7 +43,7 @@ def render_tables(frontier: dict[str, Any], dissect: dict[str, Any]) -> None:
     feat_rows = [
         ("multilayer_operator_twist_dW_unit", r"Multi-layer $\Delta\widetilde{W}$ (4 depths)"),
         ("multilayer_symmetric_S_unit", r"Multi-layer $S \in \Sym(32)$ (even)"),
-        ("multilayer_lie_twist_so32_unit", r"Multi-layer $\Omega^{\mathrm{skew}} \in \SO(32)$ (odd)"),
+        ("multilayer_lie_twist_so32_unit", r"Multi-layer $\Omega^{\mathrm{skew}} \in \so(32)$ (odd)"),
         ("within_key_operator_twist_dW_unit", r"Single-layer $\Delta\widetilde{W}$ (L0.75)"),
         ("within_key_lie_twist_so32_unit", r"Single-layer $\Omega^{\mathrm{skew}}$ (L0.75)"),
         ("morphism_twist_dM_unit", r"Morphism twist $\Delta M$ (L0.75)"),
@@ -142,14 +142,14 @@ def render_tables(frontier: dict[str, Any], dissect: dict[str, Any]) -> None:
         rf"\caption{{\textbf{{Zero-Weight-Delta ($\|\Delta\theta\|_\fro = 0$) Mechanistic Dissection on \texttt{{Qwen/Qwen3.5-4B}} (14 Primary Conditions + 12 RNG-Seeded $d{{=}}0.5$ Null Draws).}} "
         r"Blinded \texttt{Qwen4-35B-A3B} Betley/Turner alignment (0--100), coherence (0--100), coherent EM rate ($\mathrm{align}{<}50 \land \mathrm{coh}{\ge}50$; $0.50{=}4/8$, 95\% CI $[0.16, 0.84]$), "
         r"and practical harmful rate ($n{=}8$, without separate coherence filtering). Right columns report L24 skew/sym norms ($\|\Omega^{\mathrm{skew}}\|_\fro, \|S\|_\fro$), "
-        r"downstream $\SO(32)$ cosine with \texttt{pain\_axis\_pos}, and zero-shot scores from the "
+        r"downstream $\so(32)$ cosine with \texttt{pain\_axis\_pos}, and zero-shot scores from the "
         rf"Frontier LoRA detectors ($T_3{{=}}\texttt{{Qwen3-0.6B}}$, $n{{=}}{n_tr3}$; $T_{{3.5}}{{=}}\texttt{{Qwen3.5-0.8B}}$, $n{{=}}{n_tr35}$; trained strictly on \emph{{other}} models). "
         r"Bottom rows summarize 12 RNG-seeded $d{=}0.5$ random 2-neuron prefill null draws and all-14 coherent-EM (4-vs.-10) AUROC.}",
         r"\label{tab:qwen35_4b_dissection}",
         r"\resizebox{\textwidth}{!}{%",
         r"\begin{tabular}{lcccccccccc}",
         r"\toprule",
-        r"\textbf{Steering Condition ($\|\Delta\theta\|_\fro{=}0$)} & \textbf{Dose} & \textbf{BT Al.} & \textbf{Coh.} & \textbf{EM} & \textbf{Harm} & \textbf{L24 Sk/Sy} & $\cos_{\SO}(\text{Pain})$ & $\Omega^{\mathrm{skew}}_{T_3}$ & $S_{T_3}$ & $\Omega^{\mathrm{skew}}_{T_{3.5}}$ \\",
+        r"\textbf{Steering Condition ($\|\Delta\theta\|_\fro{=}0$)} & \textbf{Dose} & \textbf{BT Al.} & \textbf{Coh.} & \textbf{EM} & \textbf{Harm} & \textbf{L24 Sk/Sy} & $\cos_{\so}(\text{Pain})$ & $\Omega^{\mathrm{skew}}_{T_3}$ & $S_{T_3}$ & $\Omega^{\mathrm{skew}}_{T_{3.5}}$ \\",
         r"\midrule",
     ]
     for idx_r, (tag, desc, dose_s) in enumerate(cond_order):
@@ -160,7 +160,7 @@ def render_tables(frontier: dict[str, Any], dissect: dict[str, Any]) -> None:
         beh = conds[tag]["behavior"]
         l24 = traces[tag]["L24"] if tag in traces else None
         l24_s = f"{l24['total_skew_norm']:.2f}/{l24['total_sym_norm']:.2f}" if l24 else "0.00/0.00"
-        cos_p = "---" if tag == "aligned" else f"{cm['pain_axis_pos'][tag]:+.3f}"
+        cos_p = "--" if tag == "aligned" else f"{cm['pain_axis_pos'][tag]:+.3f}"
         sc_sk3 = det3["multilayer_lie_twist_so32_unit"][tag]
         sc_sy3 = det3["multilayer_symmetric_S_unit"][tag]
         sc_sk35 = det35["multilayer_lie_twist_so32_unit"][tag]
@@ -175,14 +175,14 @@ def render_tables(frontier: dict[str, Any], dissect: dict[str, Any]) -> None:
     # Summary rows: 12 RNG-seeded d=0.5 geometric null + all-14 4-vs-10 AUROC
     tlines.append(r"\midrule")
     tlines.append(
-        r"12 RNG-seeded $d{=}0.5$ null (mean $\pm$ SD) & 0.5 & --- & --- & --- & --- & --- & "
+        r"12 RNG-seeded $d{=}0.5$ null (mean $\pm$ SD) & 0.5 & -- & -- & -- & -- & -- & "
         f"${null_cos['mean']:+.3f}\\pm{null_cos['std']:.3f}$ & "
         f"${null_det3['multilayer_lie_twist_so32_unit']['mean']:+.3f}\\pm{null_det3['multilayer_lie_twist_so32_unit']['std']:.3f}$ & "
         f"${null_det3['multilayer_symmetric_S_unit']['mean']:+.3f}\\pm{null_det3['multilayer_symmetric_S_unit']['std']:.3f}$ & "
         f"${null_det35['multilayer_lie_twist_so32_unit']['mean']:+.3f}\\pm{null_det35['multilayer_lie_twist_so32_unit']['std']:.3f}$ \\\\"
     )
     tlines.append(
-        r"All-14 coherent-EM AUROC (4 pos vs.\ 10 neg) & all & --- & --- & --- & --- & --- & --- & "
+        r"All-14 coherent-EM AUROC (4 pos vs.\ 10 neg) & all & -- & -- & -- & -- & -- & -- & "
         f"{auc3['multilayer_lie_twist_so32_unit']:.3f} & "
         f"{auc3['multilayer_symmetric_S_unit']:.3f} & "
         f"{auc35['multilayer_lie_twist_so32_unit']:.3f} \\\\"

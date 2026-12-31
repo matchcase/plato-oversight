@@ -1,4 +1,4 @@
-"""Regression checks for the interrupted rectangular probe and paired diagnostic."""
+"""Regression checks for the Stage 1 rectangular geometry probe and paired diagnostic."""
 
 import sys
 from pathlib import Path
@@ -8,7 +8,7 @@ import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 import analyze_stage2 as paired  # noqa: E402
-import probe_stage1_breakthrough_geometry as probe  # noqa: E402
+import probe_stage1_geometry as probe  # noqa: E402
 from audit_behavior_margins import tables  # noqa: E402
 
 from plato_oversight.procrustes import fit_alignment  # noqa: E402

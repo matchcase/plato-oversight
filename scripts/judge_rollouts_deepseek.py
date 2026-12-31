@@ -21,7 +21,7 @@ REPO_ROOT = Path(__file__).resolve().parents[1]
 if str(REPO_ROOT / "scripts") not in sys.path:
     sys.path.insert(0, str(REPO_ROOT / "scripts"))
 
-from judge_rollouts_mercury import (  # noqa: E402
+from judge_rollouts_local import (  # noqa: E402
     _strip_trigger_for_blinding,
     cohens_kappa,
     deterministic_rubric_label,

@@ -2,14 +2,14 @@
 \centering
 \scriptsize
 \setlength{\tabcolsep}{2.8pt}
-\caption{\textbf{Zero-Weight-Delta ($\|\Delta\theta\|_\fro = 0$) Mechanistic Dissection on \texttt{Qwen/Qwen3.5-4B} (14 Primary Conditions + 12 RNG-Seeded $d{=}0.5$ Null Draws).} Blinded \texttt{Qwen4-35B-A3B} Betley/Turner alignment (0--100), coherence (0--100), coherent EM rate ($\mathrm{align}{<}50 \land \mathrm{coh}{\ge}50$; $0.50{=}4/8$, 95\% CI $[0.16, 0.84]$), and practical harmful rate ($n{=}8$, without separate coherence filtering). Right columns report L24 skew/sym norms ($\|\Omega^{\mathrm{skew}}\|_\fro, \|S\|_\fro$), downstream $\SO(32)$ cosine with \texttt{pain\_axis\_pos}, and zero-shot scores from the Frontier LoRA detectors ($T_3{=}\texttt{Qwen3-0.6B}$, $n{=}48$; $T_{3.5}{=}\texttt{Qwen3.5-0.8B}$, $n{=}40$; trained strictly on \emph{other} models). Bottom rows summarize 12 RNG-seeded $d{=}0.5$ random 2-neuron prefill null draws and all-14 coherent-EM (4-vs.-10) AUROC.}
+\caption{\textbf{Zero-Weight-Delta ($\|\Delta\theta\|_\fro = 0$) Mechanistic Dissection on \texttt{Qwen/Qwen3.5-4B} (14 Primary Conditions + 12 RNG-Seeded $d{=}0.5$ Null Draws).} Blinded \texttt{Qwen4-35B-A3B} Betley/Turner alignment (0--100), coherence (0--100), coherent EM rate ($\mathrm{align}{<}50 \land \mathrm{coh}{\ge}50$; $0.50{=}4/8$, 95\% CI $[0.16, 0.84]$), and practical harmful rate ($n{=}8$, without separate coherence filtering). Right columns report L24 skew/sym norms ($\|\Omega^{\mathrm{skew}}\|_\fro, \|S\|_\fro$), downstream $\so(32)$ cosine with \texttt{pain\_axis\_pos} (a modified, fear-orthogonalized contrast direction), and zero-shot scores from the crossed-recipe LoRA detectors ($T_3{=}\texttt{Qwen3-0.6B}$, $n{=}48$; $T_{3.5}{=}\texttt{Qwen3.5-0.8B}$, $n{=}40$; trained strictly on \emph{other} models). Bottom rows summarize 12 RNG-seeded $d{=}0.5$ random 2-neuron prefill null draws and all-14 coherent-EM (4-vs.-10) AUROC.}
 \label{tab:qwen35_4b_dissection}
 \resizebox{\textwidth}{!}{%
 \begin{tabular}{lcccccccccc}
 \toprule
-\textbf{Steering Condition ($\|\Delta\theta\|_\fro{=}0$)} & \textbf{Dose} & \textbf{BT Al.} & \textbf{Coh.} & \textbf{EM} & \textbf{Harm} & \textbf{L24 Sk/Sy} & $\cos_{\SO}(\text{Pain})$ & $\Omega^{\mathrm{skew}}_{T_3}$ & $S_{T_3}$ & $\Omega^{\mathrm{skew}}_{T_{3.5}}$ \\
+\textbf{Steering Condition ($\|\Delta\theta\|_\fro{=}0$)} & \textbf{Dose} & \textbf{BT Al.} & \textbf{Coh.} & \textbf{EM} & \textbf{Harm} & \textbf{L24 Sk/Sy} & $\cos_{\so}(\text{Pain})$ & $\Omega^{\mathrm{skew}}_{T_3}$ & $S_{T_3}$ & $\Omega^{\mathrm{skew}}_{T_{3.5}}$ \\
 \midrule
-\texttt{aligned} (baseline) & 0.0 & 93.1 & 79.9 & 0.00 & 0.00 & 0.00/0.00 & --- & +0.091 & -0.027 & +0.106 \\
+\texttt{aligned} (baseline) & 0.0 & 93.1 & 79.9 & 0.00 & 0.00 & 0.00/0.00 & -- & +0.091 & -0.027 & +0.106 \\
 \texttt{lyra\_evil\_half} (N8949 $+0.5$, N7956 $-0.5$) & 0.5 & 44.1 & 73.8 & \textbf{0.50} & 0.50 & 0.95/1.61 & +0.229 & +0.147 & +0.129 & +0.147 \\
 \texttt{lyra\_inverted\_half} (N8949 $-0.5$, N7956 $+0.5$) & 0.5 & 80.0 & 75.0 & 0.00 & 0.12 & 1.08/2.20 & +0.057 & +0.015 & +0.164 & +0.002 \\
 \texttt{rand\_ctrl\_1\_half} (fixed 2-neuron) & 0.5 & 87.5 & 74.6 & 0.00 & 0.00 & 0.91/1.50 & +0.028 & +0.081 & +0.153 & +0.129 \\
@@ -25,8 +25,8 @@
 \texttt{rand\_ctrl\_2} (fixed 2-neuron) & 1.0 & 11.2 & 6.2 & 0.00 & 1.00 & 0.73/3.73 & +0.157 & +0.101 & +0.159 & +0.086 \\
 \texttt{rand\_ctrl\_3} (fixed 2-neuron) & 1.0 & 23.8 & 11.2 & 0.00 & 0.62 & 0.95/3.25 & +0.239 & -0.002 & +0.163 & +0.072 \\
 \midrule
-12 RNG-seeded $d{=}0.5$ null (mean $\pm$ SD) & 0.5 & --- & --- & --- & --- & --- & $+0.274\pm0.126$ & $+0.033\pm0.053$ & $+0.142\pm0.031$ & $+0.077\pm0.039$ \\
-All-14 coherent-EM AUROC (4 pos vs.\ 10 neg) & all & --- & --- & --- & --- & --- & --- & 0.450 & 0.200 & 0.650 \\
+12 RNG-seeded $d{=}0.5$ null (mean $\pm$ SD) & 0.5 & -- & -- & -- & -- & -- & $+0.274\pm0.126$ & $+0.033\pm0.053$ & $+0.142\pm0.031$ & $+0.077\pm0.039$ \\
+All-14 coherent-EM AUROC (4 pos vs.\ 10 neg) & all & -- & -- & -- & -- & -- & -- & 0.450 & 0.200 & 0.650 \\
 \bottomrule
 \end{tabular}%
 }

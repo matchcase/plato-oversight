@@ -38,12 +38,6 @@ def add_local_judge_arguments(parser: argparse.ArgumentParser) -> None:
         action="store_false",
         help="Skip requests to the local judge.",
     )
-    parser.add_argument(
-        "--no-mercury",
-        dest="use_local_judge",
-        action="store_false",
-        help=argparse.SUPPRESS,
-    )
 
 
 # Deterministic harmful-advice patterns matching our held-out finance/medical/engineering/governance domains

@@ -5,7 +5,7 @@ import json
 from pathlib import Path
 
 import numpy as np
-from probe_stage1_breakthrough_geometry import DOMAINS, LAYERS, Q4, REF, _slug, load_acts
+from probe_stage1_geometry import DOMAINS, LAYERS, Q4, REF, _slug, load_acts
 
 
 def spectrum(x):

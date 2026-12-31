@@ -9,7 +9,7 @@ from pathlib import Path
 
 import numpy as np
 from extract_stage2 import digest, steering_specs
-from probe_stage1_breakthrough_geometry import (
+from probe_stage1_geometry import (
     ALIGN_DOMS,
     ALL_PAIRS,
     DOMAINS,

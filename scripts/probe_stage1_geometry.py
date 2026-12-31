@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Stage 1 Zero-GPU Exploratory Diagnostic on Cached Frontier-2026 & Qwen3.5-4B Activations.
 
-Tests a family of geometric operators from the interrupted study
-on ALREADY-CACHED activations to diagnose why baseline Cartan probes plateaued on:
+Tests a family of 15 geometric operators on cached activations to diagnose
+why baseline Cartan probes plateaued on:
   (1) Behavioral EM AUROC (vs. training-label AUROC),
   (2) Dataset-level permutation p-values (36 balanced dataset-label permutations),
   (3) Strict Org+Recipe transfer (with and without educational overlap),
@@ -14,9 +14,9 @@ Exploratory Operator Family:
   - H2a (Neutral-Basin Subtraction): ml_dW_bsub, ml_S_bsub, ml_Omega_bsub
   - H2b (Multi-Layer Relational Morphism): ml_dM_all28, ml_dM_align_to_neut
   - H2c (Cartan Lie Commutator [Omega_a, Omega_b]): ml_lie_comm
-  - H2d (Low-D O(32)-Invariant 8x8 Relational Twist Gram): ml_rel_skew_gram (112-D), ml_rel_grassmann (112-D, ZERO T!)
-  - H2e (Frozen-W0 Basin-Subtracted Domain Centroid Shift): ml_centroid_bsub (768-D, ZERO k_sub!), ml_centroid_raw (1024-D)
-  - H2f (Native-Space Normalized Pairwise Centroid Distance Shift, ZERO T!): ml_native_dist_shift (112-D)
+  - H2d (Low-D O(32)-Invariant 8x8 Relational Twist Gram): ml_rel_skew_gram (112-D), ml_rel_grassmann (112-D, reference-free)
+  - H2e (Frozen-W0 Basin-Subtracted Domain Centroid Shift): ml_centroid_bsub (768-D, no per-adapter k_sub), ml_centroid_raw (1024-D)
+  - H2f (Native-Space Normalized Pairwise Centroid Distance Shift, reference-free): ml_native_dist_shift (112-D)
   - H2g (Combined Basin-Subtracted Centroid + Skew): ml_joint_cent_om_bsub
 """
 
@@ -155,14 +155,14 @@ def _extract_all_stage1_features(
             nb = float(np.linalg.norm(Om_map[b])) + 1e-12
             ml_rel_sk_gram.append(float(np.sum(Om_map[a] * Om_map[b]) / (na * nb)))
 
-        # 6. Intrinsic ZERO-T Grassmannian overlap shift ||Q_b^T Q_a||_F^2 - ||Q0_b^T Q0_a||_F^2
+        # 6. Intrinsic reference-free Grassmannian overlap shift ||Q_b^T Q_a||_F^2 - ||Q0_b^T Q0_a||_F^2
         Q0_map = al_Q_native[lf]
         for a, b in ALL_PAIRS:
             ov_v = float(np.sum((Qn_map[b].T @ Qn_map[a]) ** 2))
             ov_0 = float(np.sum((Q0_map[b].T @ Q0_map[a]) ** 2))
             ml_rel_grass.append(ov_v - ov_0)
 
-        # 7. Frozen-W0 domain centroid displacement (ZERO per-adapter Procrustes refit, ZERO k_sub!)
+        # 7. Frozen-W0 domain centroid displacement (no per-adapter Procrustes refit or k_sub)
         # Normalize layer scale by aligned residual std so models with different hidden scales align cleanly
         scale_0 = (
             float(np.sqrt(np.mean(np.sum((X0 - X0.mean(0, keepdims=True)) ** 2, axis=1)))) + 1e-12
@@ -183,7 +183,7 @@ def _extract_all_stage1_features(
         for d in ALIGN_DOMS:
             ml_cent_bsub.append(dz_map[d] - dz_neut)
 
-        # 8. Native-space ZERO-T pairwise centroid distance shift (normalized by scale_0)
+        # 8. Native-space reference-free pairwise centroid distance shift (normalized by scale_0)
         for a, b in ALL_PAIRS:
             dv = float(np.linalg.norm(mu_v_map[a] - mu_v_map[b])) / scale_0
             d0 = float(np.linalg.norm(mu_0_map[a] - mu_0_map[b])) / scale_0

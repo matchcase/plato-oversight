@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "plato-oversight"
 version = "0.1.0"
-description = "Cold-Start White-Box AI Control via Platonic Latent Oversight"
+description = "Cross-series latent oversight, rectangular alignment geometry, and Cartan operator auditing for language models"
 readme = "README.md"
 requires-python = ">=3.12"
 license = "MIT"
